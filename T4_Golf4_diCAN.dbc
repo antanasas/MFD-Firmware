@@ -1,0 +1,228 @@
+VERSION "1.0"
+
+NS_ :
+
+BS_:
+
+BU_: ECU Display
+
+BO_ 640 Engine_1: 8 ECU
+ SG_ IdleInfo : 0|1@1+ (1,0) [0|1] "" Display
+ SG_ PedalValueInaccurate : 1|1@1+ (1,0) [0|1] "" Display
+ SG_ KickdownSwitch : 2|1@1+ (1,0) [0|1] "" Display
+ SG_ ClutchSwitch : 3|1@1+ (1,0) [0|1] "" Display
+ SG_ BrakeMessageTimeout : 4|1@1+ (1,0) [0|1] "" Display
+ SG_ BrakeTorqueInterventionFault : 5|1@1+ (1,0) [0|1] "" Display
+ SG_ GearboxTorqueInterventionFault : 6|1@1+ (1,0) [0|1] "" Display
+ SG_ TorqueDataInaccurate : 7|1@1+ (1,0) [0|1] "" Display
+ SG_ InternalEngineTorque : 8|8@1+ (0.39,0) [0|99.45] "MDI" Display
+ SG_ EngineRPM : 16|16@1+ (0.25,0) [0|16383.75] "rpm" Display
+ SG_ InternalTorqueNoExternalInput : 32|8@1+ (0.39,0) [0|99.45] "MDI" Display
+ SG_ PedalOrThrottle : 40|8@1+ (0.4,0) [0|102.0] "%" Display
+ SG_ MechanicalTorqueLoss : 48|8@1+ (0.39,0) [0|99.45] "MDI" Display
+ SG_ DriverTorqueRequest : 56|8@1+ (0.39,0) [0|99.45] "MDI" Display
+
+BO_ 648 Engine_2: 8 ECU
+ SG_ MuxCode : 6|2@1+ (1,0) [0|3] "" Display
+ SG_ CoolantTemperature : 8|8@1+ (0.75,-48) [-48|143.25] "" Display
+ SG_ BrakeLightSwitch : 16|1@1+ (1,0) [0|1] "" Display
+ SG_ BrakeTestSwitch : 17|1@1+ (1,0) [0|1] "" Display
+ SG_ CoolantTemperatureFault : 18|1@1+ (1,0) [0|1] "" Display
+ SG_ ACCommand : 19|1@1+ (1,0) [0|1] "" Display
+ SG_ NormalOperation : 20|1@1+ (1,0) [0|1] "" Display
+ SG_ OBD2FreezeFrame : 21|1@1+ (1,0) [0|1] "" Display
+ SG_ CruiseStatus : 22|2@1+ (1,0) [0|3] "" Display
+ SG_ VehicleSpeed : 24|8@1+ (1.28,0) [0|326.4] "km/h" Display
+ SG_ CruiseSetSpeed : 32|8@1+ (1.28,0) [0|326.4] "km/h" Display
+ SG_ IdleRPMTarget : 40|8@1+ (10,0) [0|2550] "rpm" Display
+ SG_ TorqueLimit : 48|8@1+ (0.39,0) [0|99.45] "MDI" Display
+ SG_ MinTorqueAtIgnition : 56|8@1+ (0.39,0) [0|99.45] "MDI" Display
+
+BO_ 800 Cluster_1: 8 ECU
+ SG_ DriverDoor : 0|1@1+ (1,0) [0|1] "" Display
+ SG_ FuelLevelFault : 1|1@1+ (1,0) [0|1] "" Display
+ SG_ OilPressure : 2|1@1+ (1,0) [0|1] "" Display
+ SG_ DynamicOilPressureWarning : 3|1@1+ (1,0) [0|1] "" Display
+ SG_ LowCoolant : 4|1@1+ (1,0) [0|1] "" Display
+ SG_ OverheatPrewarning : 5|1@1+ (1,0) [0|1] "" Display
+ SG_ LowFuelLamp : 6|1@1+ (1,0) [0|1] "" Display
+ SG_ GlowPlugLamp : 7|1@1+ (1,0) [0|1] "" Display
+ SG_ BrakeInfo : 8|2@1+ (1,0) [0|3] "" Display
+ SG_ ChargingLamp : 10|1@1+ (1,0) [0|1] "" Display
+ SG_ ActuatorTest : 11|1@1+ (1,0) [0|1] "" Display
+ SG_ Refueling : 15|1@1+ (1,0) [0|1] "" Display
+ SG_ FuelLevel : 16|7@1+ (1,0) [0|127] "l" Display
+ SG_ FuelWarning : 23|1@1+ (1,0) [0|1] "" Display
+ SG_ SpeedSource : 24|1@1+ (1,0) [0|1] "" Display
+ SG_ ID320_VehicleSpeed : 25|15@1+ (0.01,0) [0|327.67] "km/h" Display
+ SG_ ADRBuzzerOff : 42|1@1+ (1,0) [0|1] "" Display
+ SG_ SetTimeGap : 43|1@1+ (1,0) [0|1] "" Display
+ SG_ LeftTurnSignal : 44|1@1+ (1,0) [0|1] "" Display
+ SG_ RightTurnSignal : 45|1@1+ (1,0) [0|1] "" Display
+ SG_ DisplayedSpeed : 46|10@1+ (0.32,0) [0|327.36] "km/h" Display
+
+BO_ 896 Engine_3: 8 ECU
+ SG_ GlowPlugMessage : 0|1@1+ (1,0) [0|1] "" Display
+ SG_ OverheatProtection : 1|1@1+ (1,0) [0|1] "" Display
+ SG_ RequestedRPMPriority : 2|1@1+ (1,0) [0|1] "" Display
+ SG_ ID380_PedalValueInaccurate : 4|1@1+ (1,0) [0|1] "" Display
+ SG_ ThrottleAngleInaccurate : 5|1@1+ (1,0) [0|1] "" Display
+ SG_ EngineECULocked : 6|1@1+ (1,0) [0|1] "" Display
+ SG_ IntakeAirTempFault : 7|1@1+ (1,0) [0|1] "" Display
+ SG_ IntakeAirTemperature : 8|8@1+ (0.75,-48) [-48|143.25] "" Display
+ SG_ RawAcceleratorPedal : 16|8@1+ (0.4,0) [0|102.0] "%" Display
+ SG_ RequestedWheelTorque : 24|12@1+ (0.39,0) [0|1597.05] "MDI" Display
+ SG_ RequestedWheelTorqueSign : 36|1@1+ (1,0) [0|1] "" Display
+ SG_ NoElectronicThrottle : 38|1@1+ (1,0) [0|1] "" Display
+ SG_ NoStartStop : 39|1@1+ (1,0) [0|1] "" Display
+ SG_ RPMIntervention : 40|8@1+ (0.392,0) [0|99.96] "%" Display
+ SG_ RequestedRPM : 48|8@1+ (25,0) [0|6375] "rpm" Display
+ SG_ ThrottlePotentiometer : 56|8@1+ (0.4,0) [0|102.0] "%" Display
+
+BO_ 904 CruiseControl: 3 ECU
+ SG_ Counter : 0|8@1+ (1,0) [0|255] "" Display
+ SG_ MainSwitch : 8|1@1+ (1,0) [0|1] "" Display
+ SG_ Off : 9|1@1+ (1,0) [0|1] "" Display
+ SG_ Set : 10|1@1+ (1,0) [0|1] "" Display
+ SG_ Resume : 11|1@1+ (1,0) [0|1] "" Display
+ SG_ Decelerate : 12|1@1+ (1,0) [0|1] "" Display
+ SG_ Accelerate : 13|1@1+ (1,0) [0|1] "" Display
+ SG_ ControlFault : 14|1@1+ (1,0) [0|1] "" Display
+ SG_ Checksum : 16|8@1+ (1,0) [0|255] "" Display
+
+BO_ 1056 Cluster_2: 8 ECU
+ SG_ OutsideTempFault : 0|1@1+ (1,0) [0|1] "" Display
+ SG_ OilTempFault : 1|1@1+ (1,0) [0|1] "" Display
+ SG_ CoolantTempFault : 2|1@1+ (1,0) [0|1] "" Display
+ SG_ TrailerDetected : 3|1@1+ (1,0) [0|1] "" Display
+ SG_ ClusterDTC : 7|1@1+ (1,0) [0|1] "" Display
+ SG_ OutsideTempFiltered : 8|8@1+ (0.5,-50) [-50|77.5] "C" Display
+ SG_ OutsideTempUnfiltered : 16|8@1+ (0.5,-50) [-50|77.5] "C" Display
+ SG_ OilTemperature : 24|8@1+ (1,-60) [-60|195] "C" Display
+ SG_ ID420_CoolantTemperature : 32|8@1+ (0.75,-48) [-48|143.25] "C" Display
+ SG_ Terminal58d : 40|7@1+ (1,0) [0|127] "%" Display
+ SG_ Terminal58dFault : 47|1@1+ (1,0) [0|1] "" Display
+ SG_ Terminal58s : 48|7@1+ (1,0) [0|127] "%" Display
+ SG_ Terminal58sFault : 55|1@1+ (1,0) [0|1] "" Display
+
+BO_ 1152 Engine_5: 8 ECU
+ SG_ ID480_MuxCode : 6|2@1+ (1,0) [0|3] "" Display
+ SG_ ID480_ChargingLamp : 8|1@1+ (1,0) [0|1] "" Display
+ SG_ ID480_GlowPlugLamp : 9|1@1+ (1,0) [0|1] "" Display
+ SG_ ElectronicThrottleLamp : 10|1@1+ (1,0) [0|1] "" Display
+ SG_ OBD2Lamp : 11|1@1+ (1,0) [0|1] "" Display
+ SG_ CatalystWarning : 12|1@1+ (1,0) [0|1] "" Display
+ SG_ ACCompressorOff : 13|1@1+ (1,0) [0|1] "" Display
+ SG_ MapControlledCooling : 14|1@1+ (1,0) [0|1] "" Display
+ SG_ ACCompressorPowerReduction : 15|1@1+ (1,0) [0|1] "" Display
+ SG_ FuelConsumption : 16|15@1+ (1,0) [0|32767] "ul" Display
+ SG_ ConsumptionOverflow : 31|1@1+ (1,0) [0|1] "" Display
+ SG_ RadiatorFanCommand : 32|8@1+ (0.4,0) [0|102.0] "%" Display
+ SG_ ACPressure : 40|8@1+ (0.2,0) [0|51.0] "bar" Display
+ SG_ StarterEnable : 48|1@1+ (1,0) [0|1] "" Display
+ SG_ StarterDisengage : 49|1@1+ (1,0) [0|1] "" Display
+ SG_ CruiseMainSwitch : 50|1@1+ (1,0) [0|1] "" Display
+ SG_ DoubleTorque : 51|1@1+ (1,0) [0|1] "" Display
+ SG_ EngineTextBits : 52|4@1+ (1,0) [0|15] "" Display
+ SG_ ID480_Checksum : 56|8@1+ (1,0) [0|255] "" Display
+
+BO_ 1160 Engine_6: 8 ECU
+ SG_ ID488_Checksum : 0|8@1+ (1,0) [0|255] "" Display
+ SG_ TargetTorqueForGearbox : 8|8@1+ (0.39,0) [0|99.45] "MDI" Display
+ SG_ ActualTorqueForGearbox : 16|8@1+ (0.39,0) [0|99.45] "MDI" Display
+ SG_ AltitudeInfo : 24|8@1+ (0.00787,0) [0|2.00685] "" Display
+ SG_ CruiseAccelTarget : 32|8@1+ (0.024,-3.984) [-3.984|2.136] "m/s2" Display
+ SG_ CruiseBrakeInterventionEnable : 56|1@1+ (1,0) [0|1] "" Display
+ SG_ OilTemperatureProtection : 57|1@1+ (1,0) [0|1] "" Display
+ SG_ ID488_Counter : 60|4@1+ (1,0) [0|15] "" Display
+
+BO_ 1312 Cluster_3: 8 ECU
+ SG_ ID520_MuxCode : 14|2@1+ (1,0) [0|3] "" Display
+ SG_ KeyInfo : 16|4@1+ (1,0) [0|15] "" Display
+ SG_ StandstillTime : 24|15@1+ (4,0) [0|131068] "sec" Display
+ SG_ StandstillTimeFault : 39|1@1+ (1,0) [0|1] "" Display
+ SG_ Odometer : 40|20@1+ (1,0) [0|1048575] "km" Display
+
+BO_ 1408 Engine_Flexia: 3 ECU
+ SG_ RawByte0 : 0|8@1+ (1,0) [0|255] "" Display
+ SG_ RawByte1 : 8|8@1+ (1,0) [0|255] "" Display
+ SG_ RawByte2 : 16|8@1+ (1,0) [0|255] "" Display
+
+BO_ 1488 SystemInfo_1: 6 ECU
+ SG_ ExternalCANConnected : 0|1@1+ (1,0) [0|1] "" Display
+ SG_ PowertrainCANDiagnostics : 1|1@1+ (1,0) [0|1] "" Display
+ SG_ ComfortCANSleep : 2|1@1+ (1,0) [0|1] "" Display
+ SG_ ComfortCANDiagnostics : 3|1@1+ (1,0) [0|1] "" Display
+ SG_ InfotainmentCANSleep : 4|1@1+ (1,0) [0|1] "" Display
+ SG_ InfotainmentCANDiagnostics : 5|1@1+ (1,0) [0|1] "" Display
+ SG_ InfotainmentCANInstalled : 6|1@1+ (1,0) [0|1] "" Display
+ SG_ InstallationInfoValid : 7|1@1+ (1,0) [0|1] "" Display
+ SG_ VehicleClass : 8|4@1+ (1,0) [0|15] "" Display
+ SG_ VehicleMake2 : 12|4@1+ (1,0) [0|15] "" Display
+ SG_ VehicleVariant : 16|4@1+ (1,0) [0|15] "" Display
+ SG_ VehicleGeneration : 20|4@1+ (1,0) [0|15] "" Display
+ SG_ VehicleIndex : 24|4@1+ (1,0) [0|15] "" Display
+ SG_ RightHandDrive : 28|1@1+ (1,0) [0|1] "" Display
+ SG_ FourDoors : 29|1@1+ (1,0) [0|1] "" Display
+ SG_ ComfortCAN41Minor : 32|4@1+ (1,0) [0|15] "" Display
+ SG_ ComfortCAN41Major : 36|4@1+ (1,0) [0|15] "" Display
+ SG_ PowertrainCAN41Minor : 40|4@1+ (1,0) [0|15] "" Display
+ SG_ PowertrainCAN41Major : 44|4@1+ (1,0) [0|15] "" Display
+
+BO_ 1496 InstalledModules_1: 8 ECU
+ SG_ EngineECU : 0|1@1+ (1,0) [0|1] "" Display
+ SG_ TransmissionECU : 1|1@1+ (1,0) [0|1] "" Display
+ SG_ ABS : 2|1@1+ (1,0) [0|1] "" Display
+ SG_ ClimatronicPowertrain : 3|1@1+ (1,0) [0|1] "" Display
+ SG_ Airbag : 4|1@1+ (1,0) [0|1] "" Display
+ SG_ ADR : 5|1@1+ (1,0) [0|1] "" Display
+ SG_ BCM_Powertrain : 6|1@1+ (1,0) [0|1] "" Display
+ SG_ AWD : 7|1@1+ (1,0) [0|1] "" Display
+ SG_ SteeringAngle : 8|1@1+ (1,0) [0|1] "" Display
+ SG_ InjectionPump : 9|1@1+ (1,0) [0|1] "" Display
+ SG_ ClusterPowertrain : 10|1@1+ (1,0) [0|1] "" Display
+ SG_ PowerSteering : 11|1@1+ (1,0) [0|1] "" Display
+ SG_ BrakeBooster : 12|1@1+ (1,0) [0|1] "" Display
+ SG_ KessyPowertrain : 13|1@1+ (1,0) [0|1] "" Display
+ SG_ LevelControl : 14|1@1+ (1,0) [0|1] "" Display
+ SG_ DamperModule : 15|1@1+ (1,0) [0|1] "" Display
+ SG_ BatteryManager : 16|1@1+ (1,0) [0|1] "" Display
+ SG_ GearSelector : 17|1@1+ (1,0) [0|1] "" Display
+ SG_ StabilizerDisconnect : 18|1@1+ (1,0) [0|1] "" Display
+ SG_ BCM_Comfort : 24|1@1+ (1,0) [0|1] "" Display
+ SG_ CentralBodyElectronics : 25|1@1+ (1,0) [0|1] "" Display
+ SG_ ID5D8_DriverDoor : 26|1@1+ (1,0) [0|1] "" Display
+ SG_ PassengerDoor : 27|1@1+ (1,0) [0|1] "" Display
+ SG_ RearLeftDoor : 28|1@1+ (1,0) [0|1] "" Display
+ SG_ RearRightDoor : 29|1@1+ (1,0) [0|1] "" Display
+ SG_ Memory : 30|1@1+ (1,0) [0|1] "" Display
+ SG_ RoofModule : 31|1@1+ (1,0) [0|1] "" Display
+ SG_ ClusterComfort : 32|1@1+ (1,0) [0|1] "" Display
+ SG_ TirePressure : 33|1@1+ (1,0) [0|1] "" Display
+ SG_ SteeringColumn : 34|1@1+ (1,0) [0|1] "" Display
+ SG_ Gateway : 35|1@1+ (1,0) [0|1] "" Display
+ SG_ ClimateComfort : 36|1@1+ (1,0) [0|1] "" Display
+ SG_ ParkingAid : 37|1@1+ (1,0) [0|1] "" Display
+ SG_ ParkingHeater : 39|1@1+ (1,0) [0|1] "" Display
+ SG_ ConvertibleRoof : 40|1@1+ (1,0) [0|1] "" Display
+ SG_ KessyComfort : 41|1@1+ (1,0) [0|1] "" Display
+ SG_ WiperModule : 42|1@1+ (1,0) [0|1] "" Display
+ SG_ EnergyManagement : 43|1@1+ (1,0) [0|1] "" Display
+ SG_ TrailerModule : 44|1@1+ (1,0) [0|1] "" Display
+ SG_ PassengerSeatMemory : 45|1@1+ (1,0) [0|1] "" Display
+ SG_ RearSeatMemory : 46|1@1+ (1,0) [0|1] "" Display
+ SG_ MemoryBehindDriver : 47|1@1+ (1,0) [0|1] "" Display
+ SG_ AutoHeadlights : 48|1@1+ (1,0) [0|1] "" Display
+ SG_ FuelSender : 49|1@1+ (1,0) [0|1] "" Display
+ SG_ RearLeftClimatePanel : 52|1@1+ (1,0) [0|1] "" Display
+ SG_ RearMMI : 54|1@1+ (1,0) [0|1] "" Display
+ SG_ FrontMMI : 55|1@1+ (1,0) [0|1] "" Display
+ SG_ Radio : 56|1@1+ (1,0) [0|1] "" Display
+ SG_ Phone : 57|1@1+ (1,0) [0|1] "" Display
+ SG_ Navigation : 58|1@1+ (1,0) [0|1] "" Display
+ SG_ Telematics : 59|1@1+ (1,0) [0|1] "" Display
+ SG_ VoiceInput : 60|1@1+ (1,0) [0|1] "" Display
+ SG_ CDChanger : 61|1@1+ (1,0) [0|1] "" Display
+ SG_ DSP : 62|1@1+ (1,0) [0|1] "" Display
+ SG_ TV_Tuner : 63|1@1+ (1,0) [0|1] "" Display
+
