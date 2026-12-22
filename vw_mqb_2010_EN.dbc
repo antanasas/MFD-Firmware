@@ -1,0 +1,1345 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_: Airbag_MQB BAP_Tester_MQB BMS_MQB DataLogger_MQB Gateway_MQB Gearbox_DQ_Hybrid_MQB Gearbox_DQ_MQB LEH_MQB Engine_Diesel_MQB Engine_Hybrid_MQB Engine_Gasoline_MQB SAK_MQB GearSelector_MQB Vector__XXX Node9 l c i XXX
+
+
+BO_ 290 ACC_06: 8 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LimitedLaunchDynamics : 12|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AllowedControlErrorLower : 16|6@1+ (0.024,0) [0|1.512] "Unit_MeterPerSeconSquar" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ StartStopInfo : 22|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ TargetAcceleration : 24|11@1+ (0.005,-7.22) [-7.22|3.005] "Unit_MeterPerSeconSquar" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AllowedControlErrorUpper : 35|5@1+ (0.0625,0) [0|1.9375] "Unit_MeterPerSeconSquar" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ NegativeTargetAccelGradient : 40|8@1+ (0.05,0) [0|12.75] "Unit_MeterPerCubicSecon" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ PositiveTargetAccelGradient : 48|8@1+ (0.05,0) [0|12.75] "Unit_MeterPerCubicSecon" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ StartMoving : 56|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Stop : 57|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACCType : 58|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACCStatus : 60|3@1+ (1,0) [0|7] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ MinimumBraking : 63|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 279 ACC_10: 8 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Airbag_MQB
+ SG_ AWV1_PrefillRequest : 16|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ ANB_CM_Info : 17|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AWV2_Enable : 18|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ AWV1_HBA_Parameter : 19|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ AWV2_JerkProfile : 21|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ AWV2_PriorityWarning : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ANB_CM_Request : 25|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ ANB_PartialBrakeInfo : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ANB_EmergencyFlash : 27|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ANB_PartialBrakeEnable : 28|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ ANB_TargetPartialDecelRequest : 29|10@1+ (0.024,-20.016) [-20.016|4.536] "Unit_MeterPerSeconSquar" Airbag_MQB
+ SG_ ANB_TargetBrakeEnable : 39|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ AWV_PreStage : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AWV_Hold : 41|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 64 Airbag_01: 8 Airbag_MQB
+ SG_ AirbagCRC : 0|8@1+ (1,0) [0|255] "" BMS_MQB,Gateway_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AirbagCounter : 8|4@1+ (1,0) [0|15] "" BMS_MQB,Gateway_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RGS_Actuation : 12|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ FrontCrash : 16|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ RearCrash : 17|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ DriverSideCrash : 18|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PassengerSideCrash : 19|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ RolloverCrash : 20|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ CrashIntensity : 21|3@1+ (1,0) [0|7] "" BMS_MQB,Gateway_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AirbagLamp : 24|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ AirbagDisabled : 25|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PassengerAirbagDisabled : 26|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ AirbagSystemFault : 27|1@1+ (1,0) [0|1] "" BMS_MQB,Gateway_MQB,LEH_MQB
+ SG_ Diagnostics : 28|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ActuatorTest : 29|1@1+ (1,0) [0|1] "" BMS_MQB,Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Passenger_ErhAuf_Code : 30|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ DriverBeltWarning : 32|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PassengerBeltWarning : 33|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PedestrianDisplay : 34|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ AKS_Text : 36|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ PAO_LampRequest : 38|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ MKB_Valid : 39|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ MKB_Request : 40|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ SupplyVoltage : 41|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 1312 Airbag_02: 8 Airbag_MQB
+ SG_ PassengerOccupancy : 26|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ DriverBuckle : 40|2@1+ (1,0) [0|3] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ PassengerBuckle : 42|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Row2DriverSideBuckle : 44|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Row2CenterBuckle : 46|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Row2PassengerSideBuckle : 48|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Row3DriverSideBuckle : 50|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Row3CenterBuckle : 52|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Row3PassengerSideBuckle : 54|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ DriverSeatPositionSensor : 56|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ PassengerSeatPositionSensor : 58|2@1+ (1,0) [0|3] "" Gateway_MQB
+
+BO_ 65 Airbag_03: 8 Airbag_MQB
+ SG_ AirbagCRC : 0|8@1+ (1,0) [0|255] "" Gateway_MQB
+ SG_ AirbagCounter : 8|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ MKB_Safing : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 1633 Trailer_01: 8 Gateway_MQB
+ SG_ TrailerCounter : 0|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ECDBrakeLight : 5|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TrailerDisconnected : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearFogActive : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TrailerDetected : 8|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RearIndicatorActive : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearLeftIndicatorFault : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearRightIndicatorFault : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearBrakeLampFault : 12|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TailLampFaultLeft : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TailLampFaultRight : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AVS_Fault : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AVS_Status : 20|4@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 1626 BCM_01: 8 Gateway_MQB
+ SG_ BrakePadSensor : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeFluidSensor : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LightWarning : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ WasherFluidSensor : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CoolantSensor : 16|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ Terminal15HardwareDetected : 17|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ IceOffroadButton : 18|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ ZZH_UpperLimit : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ZZH_LowerLimit : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ZZH_InvalidLimit : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EZS_Pressed : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SST_Pressed : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HybridStartStopButton : 24|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ HazardButton : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ValetParkingButton : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RemoteStartMode : 27|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ HSK_Button : 28|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearBlindButton : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ReverseLightSwitch : 30|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ HoodSwitch : 31|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ HoodServiceSwitch : 32|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EcoDriveProfileButton : 33|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ ThermalManagement : 34|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ThermalManagementFault : 36|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ThermalManagementValid : 37|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LightWarningText : 38|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 869 BEM_05: 8 Gateway_MQB
+ SG_ GeneratorPower : 16|8@1+ (50,0) [0|12700] "Unit_Watt" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ IdleSpeedIncrease : 24|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ShutdownStages : 26|3@1+ (1,0) [0|7] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ KL_Request : 29|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ StartStopInfo : 30|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ DFM : 32|5@1+ (3.225,0.025) [0.025|100] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EMLIN_Invalid : 37|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ BatteryDisconnect : 38|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ CoastingInfo : 48|2@1+ (1,0) [0|3] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ HybridLVTargetVoltage : 50|6@1+ (0.1,10.6) [10.6|16] "Unit_Volt" LEH_MQB
+ SG_ HybridLVMinVoltage : 56|8@1+ (0.1,0) [0|25.3] "Unit_Volt" LEH_MQB
+
+BO_ 1628 BMS_Hybrid_01: 8 BMS_MQB
+ SG_ RearASVStatus : 13|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ FrontASVStatus : 14|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ServiceFault : 15|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ BatteryFanSpeed : 16|4@1+ (10,0) [0|100] "Unit_PerCent" Gateway_MQB
+ SG_ VentilationRequest : 20|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PurgeMode : 21|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ CoolingRequest : 22|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ TempBeforeCompressor : 24|8@1+ (0.5,-40) [-40|86.5] "Unit_DegreCelsi" Gateway_MQB
+ SG_ TempAfterCompressor : 32|8@1+ (0.5,-40) [-40|86.5] "Unit_DegreCelsi" Gateway_MQB
+ SG_ BatteryTemperature : 40|8@1+ (0.5,-40) [-40|86.5] "Unit_DegreCelsi" Gateway_MQB
+ SG_ IntakeAirTemperature : 48|8@1+ (0.5,-40) [-40|86.5] "Unit_DegreCelsi" Gateway_MQB
+ SG_ ActualHVVoltage : 56|8@1+ (1,100) [100|350] "Unit_Volt" Gateway_MQB
+
+BO_ 901 DriveProfile_01: 8 Gateway_MQB
+ SG_ ALR_TargetProfile : 0|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ESP_TargetProfile : 4|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ FL_TargetProfile : 8|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ DriverSwitch : 14|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ EngineTargetProfile : 16|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ GearboxTargetProfile : 20|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ ST_TargetProfile : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ SCU_TargetProfile : 28|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ DR_TargetProfile : 32|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ QS_TargetProfile : 36|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ AFS_TargetProfile : 40|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ RGS_TargetProfile : 44|4@1+ (1,0) [0|15] "" Airbag_MQB
+ SG_ EPS_TargetProfile : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ACC_TargetProfile : 52|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ SAK_TargetProfile : 56|4@1+ (1,0) [0|15] "" SAK_MQB
+ SG_ MStSt_TargetProfile : 60|4@1+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 945 DC_Hybrid_01: 8 LEH_MQB
+ SG_ LVCurrent : 12|10@1+ (1,-511) [-511|510] "Unit_Amper" Gateway_MQB
+ SG_ LVReserveCurrent : 22|10@1+ (1,-511) [-511|510] "Unit_Amper" Gateway_MQB
+ SG_ LVVoltage : 32|8@1+ (0.1,0) [0|25.3] "Unit_Volt" Gateway_MQB
+ SG_ SlowRegulation : 40|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ThermalDerating : 41|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ReducedPowerFault : 42|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ InternalFault : 43|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ VoltageFault : 44|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ LoadFactor : 56|8@1+ (0.4,0) [0|100] "Unit_PerCent" Gateway_MQB
+
+BO_ 1714 Diagnostics_01: 8 Gateway_MQB
+ SG_ AgingCounter : 0|8@1+ (1,0) [0|254] "" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,SAK_MQB
+ SG_ Odometer : 8|20@1+ (1,0) [0|1048573] "Unit_KiloMeter" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ Year : 28|7@1+ (1,2000) [2000|2127] "Unit_Year" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ Month : 35|4@1+ (1,0) [1|12] "Unit_Month" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ Day : 39|5@1+ (1,0) [1|31] "Unit_Day" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ Hour : 44|5@1+ (1,0) [0|23] "Unit_Hours" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ Minute : 49|6@1+ (1,0) [0|59] "Unit_Minut" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ Second : 55|6@1+ (1,0) [0|59] "Unit_Secon" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ Cluster02Stale : 62|1@1+ (1,0) [0|1] "" Airbag_MQB,BMS_MQB,LEH_MQB
+ SG_ Clock01Stale : 63|1@1+ (1,0) [0|1] "" Airbag_MQB,BMS_MQB,LEH_MQB
+
+BO_ 1520 Dimming_01: 8 Gateway_MQB
+ SG_ Terminal58xd : 0|8@1+ (1,0) [0|253] "" Airbag_MQB
+ SG_ Terminal58xs : 8|7@1+ (1,0) [0|100] "Unit_PerCent" Vector__XXX
+ SG_ DisplayNightMode : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Terminal58xt : 16|7@1+ (1,0) [0|100] "Unit_PerCent" Vector__XXX
+ SG_ LightSensor : 24|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 1603 Units_01: 8 Gateway_MQB
+ SG_ DateFormat : 0|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ PressureUnit : 2|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ DistanceUnit : 4|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB
+ SG_ MFASpeedUnit : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TemperatureUnit : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TimeFormat : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ConsumptionUnit : 8|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ VolumeUnit : 10|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ Language : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 260 EPB_01: 8 Gateway_MQB
+ SG_ EPB_CRC : 0|8@1+ (1,0) [0|255] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EPB_Counter : 8|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LongitudinalAccelQuality : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ClutchTravelQuality : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BCM2_EngineWakeup : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DecelRequestEnable : 15|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DecelerationRequest : 16|8@1+ (0.048,-7.968) [-7.968|4.224] "Unit_MeterPerSeconSquar" Vector__XXX
+ SG_ LongitudinalAcceleration : 24|8@1+ (1,-128) [-128|126] "Unit_PerCentOfForceOfGravi" Vector__XXX
+ SG_ ClutchPedalTravel : 32|8@1+ (0.4,0) [8|92] "Unit_PerCent" Vector__XXX
+ SG_ LaunchRequestDetected : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DAA_ConditionsMet : 49|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ FaultStatus : 50|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ SwitchPosition : 52|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SwitchPositionQuality : 54|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACCConsistency : 55|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ClampingForce : 56|5@1+ (1,0) [0|29] "Unit_KiloNewto" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ EPBStatus : 61|2@1+ (1,0) [0|3] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 257 ESP_02: 8 Gateway_MQB
+ SG_ ESP_CRC : 0|8@1+ (1,0) [0|255] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ESP_Counter : 8|4@1+ (1,0) [0|15] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ YawRateQuality : 12|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ LongitudinalAccelQuality : 13|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LateralAccelQuality : 14|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Standstill : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LateralAcceleration : 16|8@1+ (0.01,-1.27) [-1.27|1.27] "Unit_ForceOfGravi" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LongitudinalAcceleration : 24|10@1+ (0.03125,-16) [-16|15.90625] "Unit_MeterPerSeconSquar" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RollTorqueDistribution : 34|5@1+ (0.1,-1) [-1|1] "" Vector__XXX
+ SG_ RollTorqueRequestQuality : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ YawRate : 40|14@1+ (0.01,0) [0|163.82] "Unit_DegreOfArcPerSecon" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ YawRateSign : 54|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ EmergencyBrakeDisplay : 55|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ VoltageRequest : 56|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ParkingAssistCancel : 57|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ ParkingAssistStatus : 60|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 262 ESP_05: 8 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ BrakePressureQuality : 12|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DriverBrakingQuality : 13|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VacuumThreshold : 14|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ BrakePressure : 16|10@1+ (0.3,-30) [-30|276.6] "Unit_Bar" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DriverBraking : 26|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TSKDecelActive : 27|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ADS_SteeringIntervention : 28|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TSKConsistency : 29|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AWV2_BrakeJerk : 30|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AWV2_Consistency : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ECD_Fault : 32|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ECD_Unavailable : 33|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ BrakeTemperatureStatus : 34|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AutoHoldStandby : 35|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HDC_Standby : 36|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ HBA_Active : 37|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PrefillTriggered : 38|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ReverseDetected : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HillStartAssistStatus : 40|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ HDC_Active : 41|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ StartStopInfo : 42|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ InterventionRL : 44|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ InterventionRR : 45|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ InterventionFL : 46|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ InterventionFR : 47|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeBoosterVacuum : 48|8@1+ (4,0) [0|1012] "Unit_MilliBar" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AutoHoldActive : 56|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ HillStartAssistFault : 57|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ EPBDecelActive : 58|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ECDBrakeLight : 59|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EPBDecelAvailable : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakePressureStatus : 61|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EPBRequest : 62|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 914 ESP_07: 8 Gateway_MQB
+ SG_ ESP_CRC : 0|8@1+ (1,0) [0|255] "" Airbag_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ESP_Counter : 8|4@1+ (1,0) [0|15] "" Airbag_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACC_LDE : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ QuattroDrive : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ADS_Coding : 14|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ RTA_RL : 16|8@1+ (0.048828125,-6.20117) [-6.20117|6.152345625] "Unit_PerCent" Vector__XXX
+ SG_ RTA_RR : 24|8@1+ (0.048828125,-6.20117) [-6.20117|6.152345625] "Unit_PerCent" Vector__XXX
+ SG_ RTA_FR : 32|8@1+ (0.048828125,-6.20117) [-6.20117|6.152345625] "Unit_PerCent" Vector__XXX
+ SG_ OBD_WheelSensorFaultRL : 40|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OBD_WheelSensorFaultRR : 44|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OBD_WheelSensorFaultFL : 48|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OBD_WheelSensorFaultFR : 52|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DriveTypeQualification : 56|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ OffroadMode : 57|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ MKB_Ready : 58|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ MKB_Status : 59|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ CM_Variant : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ OBDStatus : 61|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 278 ESP_10: 8 Gateway_MQB
+ SG_ ESP_CRC : 0|8@1+ (1,0) [0|255] "" Airbag_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ESP_Counter : 8|4@1+ (1,0) [0|15] "" Airbag_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulseQualityFL : 12|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulseQualityFR : 13|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulseQualityRL : 14|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulseQualityRR : 15|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulsesFL : 16|10@1+ (1,0) [0|1000] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulsesFR : 26|10@1+ (1,0) [0|1000] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulsesRL : 36|10@1+ (1,0) [0|1000] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DistancePulsesRR : 46|10@1+ (1,0) [0|1000] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DirectionFL : 56|2@1+ (1,0) [0|3] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DirectionFR : 58|2@1+ (1,0) [0|3] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DirectionRL : 60|2@1+ (1,0) [0|3] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DirectionRR : 62|2@1+ (1,0) [0|3] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 178 ESP_19: 8 Gateway_MQB
+ SG_ WheelSpeedRL : 0|16@1+ (0.0075,0) [0|491.49] "Unit_KiloMeterPerHour" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ WheelSpeedRR : 16|16@1+ (0.0075,0) [0|491.49] "Unit_KiloMeterPerHour" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ WheelSpeedFL : 32|16@1+ (0.0075,0) [0|491.49] "Unit_KiloMeterPerHour" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ WheelSpeedFR : 48|16@1+ (0.0075,0) [0|491.49] "Unit_KiloMeterPerHour" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 1629 ESP_20: 8 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ BrakeSystemType : 12|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ToothCount : 16|8@1+ (1,0) [0|255] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ DriveProfile : 24|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ DriveProfileStatus : 28|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ TireCircumferenceQuality : 51|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ TireCircumference : 52|12@1+ (1,0) [0|4095] "Unit_MilliMeter" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 253 ESP_21: 8 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ BrakeInterventionTorque : 12|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VehicleSpeed : 32|16@1+ (0.01,0) [0|655.32] "Unit_KiloMeterPerHour" Airbag_MQB,BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB,SAK_MQB
+ SG_ ASRPassiveButton : 48|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ESPPassiveButton : 49|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ESPSystemStatus : 50|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ASRShiftIntervention : 51|2@1+ (1,0) [0|3] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ HoldConfirmation : 53|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SpeedQuality : 55|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ABSBraking : 56|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ASRRequest : 57|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ MSRRequest : 58|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EBDIntervention : 59|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EDLIntervention : 60|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ESPIntervention : 61|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ESP_ASP : 62|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACCStoppingActive : 63|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 987 Gateway_72: 8 Gateway_MQB
+ SG_ BCM01Stale : 0|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ SteeringColumn01Stale : 1|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ CentralLock02Stale : 2|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Wiper01Stale : 3|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Trailer01Stale : 4|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ ClimateSensor02Stale : 5|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VSG01Stale : 6|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ Climate01Stale : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Immobilizer01Stale : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LightRequest01Stale : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearDriverSideDoorOpen : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearPassengerSideDoorOpen : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RoofOpenLocked : 22|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ RoofClosedLocked : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ PassengerDoorOpen : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ReverseLightSwitch : 25|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ DriverDoorOpen : 26|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ FrontWipersActive : 27|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TrailerDetected : 28|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ HoodSwitch : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TailgateOpen : 30|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ FrontWasherActive : 31|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ThermalManagement : 32|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ KeyDriveAuthorization : 34|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ VehicleReverseLightRequest : 38|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TrailerReverseLightRequest : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HighBeam : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftTurnSignal : 50|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ RightTurnSignal : 51|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ OutsideTempOBDFault : 52|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OutsideTempUnfiltered : 56|8@1+ (0.5,-50) [-50|76] "Unit_DegreCelsi" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 989 Gateway_74: 8 Gateway_MQB
+ SG_ LH_EPS01Stale : 0|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB
+ SG_ Kessy04Stale : 1|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ LIN2Stale : 2|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ MFG01Stale : 3|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ GW_74_VA14 : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Climate02Stale : 5|1@1+ (1,0) [0|1] "" BMS_MQB
+ SG_ ParkingAid01Stale : 6|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ SteeringLock01Stale : 7|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ KessyStartStopInfo : 16|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ ParkingAidStartStopInfo : 18|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ SteeringPosition : 20|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB
+ SG_ SteeringLockTerminal50Request : 22|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ MF_StartStopInfo : 25|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ BlowerVoltageTarget : 40|8@1+ (0.05,0.5) [2|13] "Unit_Volt" BMS_MQB
+ SG_ RecirculationFlapStatus : 48|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ SteeringWheelShiftDown : 56|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ SteeringWheelShiftUp : 57|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ TiptronicFault : 58|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 296 Gearbox_06: 3 Gearbox_DQ_Hybrid_MQB
+ SG_ SelectorLock : 0|1@1+ (1,0) [0|1] "" GearSelector_MQB
+ SG_ LightingMode : 1|1@1+ (1,0) [0|1] "" GearSelector_MQB
+ SG_ TestEnable : 2|1@1+ (1,0) [0|1] "" GearSelector_MQB
+ SG_ ActualRange : 4|4@1+ (1,0) [0|15] "" GearSelector_MQB
+ SG_ TestParameter1 : 8|8@1+ (1,0) [0|255] "" GearSelector_MQB
+ SG_ TestParameter2 : 16|8@1+ (1,0) [0|255] "" GearSelector_MQB
+
+BO_ 173 Gearbox_11: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ COUNTERXX : 8|4@1+ (1,0) [0|15] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TargetEngineTorque : 12|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AnticipatedEngineTorque : 22|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TransferFunction : 32|10@1+ (0.1,0) [0|102.2] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ GearRange : 42|5@1+ (1,0) [0|31] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ShiftInProgress : 47|1@1+ (1,0) [0|1] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ClutchStatus : 54|2@1+ (1,0) [0|3] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ EngineTorqueStatus : 56|2@1+ (1,0) [0|3] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AnticipatedTorqueEnable : 58|1@1+ (1,0) [0|1] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SuppressionInhibit : 59|1@1+ (1,0) [0|1] "" Gateway_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TargetGear : 60|4@1+ (1,0) [0|15] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 174 Gearbox_12: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ GearboxCRC : 0|8@1+ (1,0) [0|255] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ GearboxCounter : 8|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TachometerDamping : 12|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ FuelCutoffSupport : 13|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SyncEnable : 14|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SyncTargetRPM : 15|9@1+ (25,0) [0|12750] "Unit_MinutInver" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SyncTime : 24|8@1+ (20,0) [0|5080] "Unit_MilliSecon" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TorqueLimitGradient : 32|8@1+ (10,0) [0|2540] "Unit_NewtoMeterPerSecon" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RaiseIdleRPMTarget : 40|8@1+ (10,0) [0|2540] "Unit_MinutInver" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AbsorbedTorque : 48|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ CylinderDeactivationRequest : 58|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ HybridRPMIntervention : 62|2@1+ (1,0) [0|3] "" Engine_Hybrid_MQB
+
+BO_ 301 Gearbox_13: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ GearboxCRC : 0|8@1+ (1,0) [0|255] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ GearboxCounter : 8|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ StartStopInfo : 12|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ LongTermProtectionTorque : 14|9@1+ (1,0) [0|509] "Unit_NewtoMeter" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ InputRPM : 48|14@1+ (1,0) [0|16381] "Unit_MinutInver" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LimpMode : 62|1@1+ (1,0) [0|1] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LongTermProtectionEnable : 63|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 968 Gearbox_14: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ OBD_ShutoffValve : 12|4@1+ (1,0) [0|15] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ MaxAccelPossible : 16|9@1+ (0.024,-2.016) [-2.016|10.224] "Unit_MeterPerSeconSquar" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DriveProfile : 25|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ DriveProfileStatus : 29|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ TorqueLoss : 32|8@1+ (1,0) [0|254] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ImmobilizerExpiryInfoEnable : 49|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ EngineECUCoding : 50|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ LaunchControl : 51|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HeatingRequest : 52|2@1+ (1,0) [0|3] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OBDStatus : 54|1@1+ (1,0) [0|1] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ LFR_Adaptation : 55|1@1+ (1,0) [0|1] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SumpTemperature : 56|8@1+ (1,-58) [-58|196] "Unit_DegreCelsi" Gateway_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 158 Gearbox_Hybrid_01: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ HybridGearboxCRC : 0|8@1+ (1,0) [0|255] "" Engine_Hybrid_MQB
+ SG_ HybridGearboxCounter : 8|4@1+ (1,0) [0|15] "" Engine_Hybrid_MQB
+ SG_ FaultStatus : 12|2@1+ (1,0) [0|3] "" Engine_Hybrid_MQB
+ SG_ K0Enable : 16|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+ SG_ IdleControlEnable : 17|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+ SG_ FastK0ClosureEnable : 18|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+ SG_ EngineEMStopEnable : 19|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+ SG_ Restart : 20|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+ SG_ FilteredTorqueBuildUp : 21|3@1+ (1,0) [0|7] "" Engine_Hybrid_MQB
+ SG_ K0RPM : 24|8@1+ (25,0) [0|6350] "Unit_MinutInver" Vector__XXX
+ SG_ ElectricMotorTorqueIntervention : 32|6@1+ (0.5,0) [0|31.5] "Unit_NewtoMeter" LEH_MQB
+ SG_ EMTorqueInterventionSign : 38|1@1+ (1,0) [0|1] "" LEH_MQB
+ SG_ SportFactor : 56|4@1+ (1,0) [0|15] "" Engine_Hybrid_MQB
+ SG_ KeepEngineActive : 61|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+ SG_ StartRequest : 62|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+ SG_ EngineStartControl : 63|1@1+ (1,0) [0|1] "" Engine_Hybrid_MQB
+
+BO_ 299 Cruise_ACC_01: 8 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ MainSwitch : 12|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Cancel : 13|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ MainSwitchType : 14|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Limiter : 15|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Set : 16|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Plus : 17|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Minus : 18|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Resume : 19|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TimeGapAdjustment : 20|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Coding : 22|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Fault : 24|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ Type468 : 25|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ButtonStage2 : 27|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ButtonTypeInfo : 28|2@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 960 TerminalStatus_01: 4 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Airbag_MQB,BMS_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Airbag_MQB,BMS_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TerminalS : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Terminal15 : 17|1@1+ (1,0) [0|1] "" Airbag_MQB,BMS_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TerminalX : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Terminal50 : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 949 Climate_11: 8 Gateway_MQB
+ SG_ RPMIncrease : 0|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ CompressorOnPrewarning : 1|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACSwitch : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CompressorTorqueStale : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Zones : 4|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ AuxHeaterPrewarning : 6|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Status : 7|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ CompressorSpeedRequest : 8|8@1+ (50,0) [0|8600] "Unit_MinutInver" Vector__XXX
+ SG_ DriveProfile : 16|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ DriveProfileStatus : 20|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ CompressorEnable : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CompressorLoad : 24|8@1+ (0.25,0) [0|63.5] "Unit_NewtoMeter" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VoltageRequest : 32|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ ThermalManagement : 34|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ StartStopInfo : 36|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ KL_Request : 40|8@1+ (0.4,0) [0|101.6] "Unit_PerCent" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ElectricHeaterStage : 48|3@1+ (1,0) [0|7] "" Engine_Diesel_MQB
+
+BO_ 1625 ACCompressor_01: 8 Gateway_MQB
+ SG_ ServiceFault : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SCICommStatus : 16|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ OutputStatus : 18|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ MainStatus : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ OverloadStatus : 21|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ InverterStatus : 24|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ PhotoTempStatus : 30|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ PhotoTemperature : 32|8@1+ (1,0) [0|254] "Unit_DegreCelsi" Vector__XXX
+ SG_ Current : 40|8@1+ (0.1,0) [0|25.4] "Unit_Amper" Engine_Hybrid_MQB
+ SG_ SpeedStatus : 48|8@1+ (50,0) [0|8600] "Unit_MinutInver" Vector__XXX
+
+BO_ 2549088277 KN_Airbag_01: 8 Airbag_MQB
+ SG_ ComponentProtection : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RunOnType : 4|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ ServiceFault : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 2549088380 KN_ElectricMotor_01: 8 LEH_MQB
+ SG_ ComponentProtection : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RunOnType : 4|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ ServiceFault : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 2549088375 KN_Gearbox_01: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ ComponentProtection : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RunOnType : 4|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ ServiceFault : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 2549088379 KN_Hybrid_01: 8 BMS_MQB
+ SG_ ComponentProtection : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RunOnType : 4|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ ServiceFault : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 2549088374 KN_Engine_01: 8 Engine_Diesel_MQB
+ SG_ ComponentProtection : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RunOnType : 4|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ ServiceFault : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 2549088284 KN_SAK: 8 SAK_MQB
+ SG_ ComponentProtection : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RunOnType : 4|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ ServiceFault : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 779 Cluster_01: 8 Gateway_MQB
+ SG_ ABSLamp : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ESPLamp : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BrakeWarningLamp : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AirbagLamp : 3|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ SILA_Valid : 4|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ SteeringLamp : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ GlowPlugLamp : 6|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB
+ SG_ NightVisionDisplayed : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ClusterCounter : 8|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACCDisplayStatus : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CruiseDisplayStatus : 13|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OilPressureSwitch : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ FuelWarning : 16|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ MFASpeedUnit : 17|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ActuatorTest : 18|1@1+ (1,0) [0|1] "" Airbag_MQB
+ SG_ LDWDisplayFault : 19|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ USVariant : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ OilPressureWarning : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ParkingBrake : 23|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ DigitalSpeed : 24|9@1+ (1,0) [0|511] "" Vector__XXX
+ SG_ ParkingAssistDisplayed : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ NightVisionDisplayFault : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LimiterDisplayStatus : 35|2@1+ (1,0) [0|3] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ DisplayedSpeed : 48|10@1+ (0.32,0) [0|325.12] "Unit_KiloMeterPerHour" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SpeedometerUnit : 58|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ACCConsistency : 59|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACCDisplayFault : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SWADisplayFault : 61|2@1+ (1,0) [0|3] "" Vector__XXX
+
+BO_ 1719 Cluster_02: 8 Gateway_MQB
+ SG_ Odometer : 0|20@1+ (1,0) [0|1048573] "Unit_KiloMeter" Vector__XXX
+ SG_ StandstillTime : 20|17@1+ (1,0) [0|131068] "Unit_Secon" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ FuelLevel : 40|7@1+ (1,0) [0|125] "Unit_Liter" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ FuelLevelFault : 47|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OutsideTempFilteredQuality : 55|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ OutsideTempFiltered : 56|8@1+ (0.5,-50) [-50|75] "Unit_DegreCelsi" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 982 RearLights_01: 8 Gateway_MQB
+ SG_ RearLightsCounter : 0|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ECDBrakeLight : 5|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ExteriorLightFault : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearPositionLightActive : 8|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ParkingLightRLActive : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ParkingLightRRActive : 10|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearBrakeLightActive : 11|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RearFogActive : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ReverseLightActive : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ IndicatorRLActive : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ IndicatorRRActive : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftIndicatorFault : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftBrakeLightFault : 17|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftTailLightFault : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftReverseLightFault : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftFogLightFault : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftTailBrakeFogFault : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightTailBrakeFogFault : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftTailBrakeFault : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftTailFogFault : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftTailBrakeIndicatorFault : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftBrakeIndicatorFault : 27|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightIndicatorFault : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightBrakeLightFault : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightTailLightFault : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightReverseLightFault : 35|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightFogLightFault : 36|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightTailBrakeFault : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightTailFogFault : 41|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightTailBrakeIndicatorFault : 42|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RightBrakeIndicatorFault : 43|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LicensePlateLightFault : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ThirdBrakeLightFault : 49|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ CenterFogLightFault : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CenterReverseLightFault : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LeftBrakeLightsTotalFault : 54|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RightBrakeLightsTotalFault : 55|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 134 SteeringAngle_01: 8 Gateway_MQB
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SensorStatus : 12|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SubDataQuality : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SteeringWheelAngleQuality : 15|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SteeringWheelAngle : 16|13@1+ (0.1,0) [0|800] "Unit_DegreOfArc" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SteeringWheelAngleSign : 29|1@1+ (1,0) [0|1] "" Airbag_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SteeringWheelSpeedSign : 30|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SteeringWheelSpeed : 31|9@1+ (5,0) [0|2500] "Unit_DegreOfArcPerSecon" Vector__XXX
+ SG_ SubData : 40|16@1+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 263 Engine_04: 8 Engine_Diesel_MQB
+ SG_ CurrentGear : 8|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ TargetGear : 12|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ OilPressure : 16|8@1+ (0.04,0) [0|10] "Unit_Bar" Gateway_MQB
+ SG_ DisplayRPM : 24|12@1+ (3,0) [0|12282] "Unit_MinutInver" Gateway_MQB
+ SG_ ShiftRecommendationAvailable : 38|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ BoostPressure : 39|9@1+ (0.01,0) [0|5.1] "Unit_Bar" Gateway_MQB
+ SG_ FuelConsumption : 48|15@1+ (1,0) [0|32767] "Unit_MicroLiter" Gateway_MQB
+ SG_ FuelConsumptionOverflow : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 1600 Engine_07: 8 Engine_Diesel_MQB
+ SG_ IntakeAirTempQuality : 0|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OilTempQuality : 1|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ CoolantTempQuality : 2|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ SoundActuatorTest : 3|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HybridHVFault : 4|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ActiveGearboxHeating : 5|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ OpenShutoffValve : 6|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ IntakeAirTemperature : 8|8@1+ (0.75,-48) [-48|141.75] "Unit_DegreCelsi" Gateway_MQB
+ SG_ OilTemperature : 16|8@1+ (1,-60) [-60|192] "Unit_DegreCelsi" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ CoolantTemperature : 24|8@1+ (0.75,-48) [-48|141.75] "Unit_DegreCelsi" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ AltitudeInfo : 32|8@1+ (0.00781,0) [0|1.98374] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ MapControlledCooling : 40|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ VersionInfo : 41|6@1+ (1,0) [0|63] "" Gateway_MQB
+ SG_ CoolGearbox : 47|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ InertiaTorque : 48|5@1+ (0.01,0) [0|0.31] "Unit_KiloGramMeterSquar" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ HeaterPumpCommand : 53|4@1+ (10,0) [0|100] "Unit_PerCent" Gateway_MQB
+ SG_ VoltageRequest : 57|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HeaterPumpRunOnTime : 58|6@1+ (15,0) [0|945] "Unit_Secon" Gateway_MQB
+
+BO_ 1607 Engine_09: 8 Engine_Diesel_MQB
+ SG_ ITM_CoolantTemperature : 0|8@1+ (0.75,-48) [-45.75|143.25] "Unit_DegreCelsi" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ E85Sensor : 8|4@1+ (10,0) [0|100] "Unit_PerCent" Gateway_MQB
+ SG_ SCR_EngineStarts : 12|4@1+ (1,0) [0|8] "" Gateway_MQB
+ SG_ SCR_Range : 16|15@1+ (1,0) [0|32766] "" Gateway_MQB
+ SG_ SCR_Warning1 : 32|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ SCR_Warning2 : 33|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ SCR_Text : 34|3@1+ (1,0) [0|7] "" Gateway_MQB
+ SG_ SCR_AcousticWarning : 37|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ WaterInFuelFilter : 40|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ SCR_SystemFault : 41|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ SCR_InducementStrategy : 42|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ CO2Factor : 44|12@1+ (1,0) [1|4094] "Unit_GramPerLiter" Gateway_MQB
+
+BO_ 167 Engine_11: 8 Engine_Diesel_MQB
+ SG_ EngineCRC : 0|8@1+ (1,0) [0|255] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ EngineCounter : 8|4@1+ (1,0) [0|15] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ RawTargetTorque : 12|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ TotalActualTorque : 22|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,SAK_MQB
+ SG_ TotalInertiaTorque : 32|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ FilteredTargetTorque : 42|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ OverrunTorque : 52|9@1+ (1,-509) [-509|0] "Unit_NewtoMeter" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ NormalOperation : 61|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ FirstInaccuracyThreshold : 62|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ EngineTorqueQuality : 63|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 168 Engine_12: 8 Engine_Diesel_MQB
+ SG_ EngineCRC : 0|8@1+ (1,0) [0|255] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ EngineCounter : 8|4@1+ (1,0) [0|15] "" BMS_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ NegativeTorqueAvailable : 12|9@1+ (1,-509) [-509|0] "Unit_NewtoMeter" Gateway_MQB
+ SG_ StaticTorqueLimit : 21|9@1+ (1,0) [0|509] "Unit_NewtoMeter" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ DynamicTorqueLimit : 30|10@1+ (1,-509) [-509|509] "Unit_NewtoMeter" Gateway_MQB
+ SG_ TorqueIntegral : 40|7@1+ (1,0) [0|100] "Unit_PerCent" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ RPMQuality : 47|1@1+ (1,0) [0|1] "" BMS_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ EngineRPM : 48|16@1+ (0.25,0) [0|16383] "Unit_MinutInver" BMS_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,SAK_MQB
+
+BO_ 958 Engine_14: 8 Engine_Diesel_MQB
+ SG_ StartStopStatus : 12|2@1+ (1,0) [0|3] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ StartStopRestart : 14|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ StartStopEngineStop : 15|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ RegenEnable : 16|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Terminal75 : 18|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ Terminal50 : 19|1@1+ (1,0) [0|1] "" Gateway_MQB,LEH_MQB
+ SG_ GearPosition : 20|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ StartStopDriverRequest : 24|2@1+ (1,0) [0|3] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ HybridReadyToDrive : 26|1@1+ (1,0) [0|1] "" BMS_MQB,Gateway_MQB
+ SG_ ExternalElectricDriveActive : 27|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ DriverBraking : 28|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ DriverBrakingQuality : 29|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ BrakeLightSwitch : 30|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ BrakePedalConsistency : 31|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ESPTimeout : 32|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ACIntervention : 33|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ StarterDisengage : 35|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ StarterEnable : 36|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ClutchSwitch : 37|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ Interlock : 38|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ EngineRunning : 39|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ Kickdown : 40|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ CylinderDeactivationStatus : 41|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ElectricACPowerReduction : 42|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ HeaterHandshake : 44|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ BrakeBoosterVacuumWarning : 45|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ CoastingEnable : 46|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ PTCStatus : 47|3@1+ (1,0) [0|7] "" Gateway_MQB
+ SG_ GearPositionQuality : 50|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ GearPositionSource : 51|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ RemoteStartMode : 52|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 1631 Engine_16: 8 Engine_Diesel_MQB
+ SG_ GradeQuality : 12|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ VehicleMassQuality : 13|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ VoltageRequest : 14|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ DPFRegeneration : 16|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ CatalystHeaterCurrent : 17|7@1+ (1,0) [0|126] "Unit_Amper" Gateway_MQB
+ SG_ SCRHeaterCurrent : 24|6@1+ (1,0) [0|62] "Unit_Amper" Gateway_MQB
+ SG_ VehicleMass : 48|8@1+ (32,0) [0|8128] "Unit_KiloGram" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ RoadGrade : 56|8@1+ (0.8,-101.6) [-101.6|101.6] "Unit_PerCent" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 812 Engine_17: 8 Engine_Diesel_MQB
+ SG_ MaxRequestedRPMPriority : 12|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ MinRequestedRPMPriority : 13|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ AirPathActive : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SpeedLimiterAvailable : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RPMIntervention : 16|8@1+ (0.39,0) [0|99.45] "Unit_PerCent" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ MinRequestedRPM : 24|8@1+ (25,0) [0|6350] "Unit_MinutInver" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ MaxRequestedRPM : 32|9@1+ (25,0) [0|12750] "Unit_MinutInver" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ DriveProfile : 41|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ DriveProfileStatus : 45|2@1+ (1,0) [0|3] "" Gateway_MQB
+
+BO_ 1648 Engine_18: 8 Engine_Diesel_MQB
+ SG_ HybridStartStopLED : 43|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ IceOffroadLED : 45|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ DeactivatedCylinderCount : 47|3@1+ (1,0) [0|7] "" Gateway_MQB
+ SG_ CylinderDeactivationText : 50|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ E85_BS_Text : 52|3@1+ (1,0) [0|7] "" Gateway_MQB
+ SG_ RPMWarning : 55|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ UpperRPMLimit : 56|8@1+ (50,0) [50|12750] "Unit_MinutInver" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 289 Engine_20: 8 Engine_Diesel_MQB
+ SG_ AcceleratorPedalRaw : 12|8@1+ (0.4,0) [0|101.6] "Unit_PerCent" Airbag_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ PedalValueQuality : 20|1@1+ (1,0) [0|1] "" Airbag_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ PedalGradient : 21|8@1+ (25,0) [0|6350] "Unit_PerCentPerSecon" Airbag_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ PedalGradientSign : 29|1@1+ (1,0) [0|1] "" Airbag_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ RelativeManifoldPressure : 30|6@1+ (18,0) [0|1116] "Unit_MilliBar" Gateway_MQB
+ SG_ ManifoldPressureMeasurementError : 36|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ IdleTorque : 37|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ OverrunFuelCutoff : 38|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ IdleRPMTarget : 40|8@1+ (10,0) [0|2540] "Unit_MinutInver" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 967 Engine_26: 8 Engine_Diesel_MQB
+ SG_ HybridHVChargeStatus : 8|3@1+ (1,0) [0|7] "" Gateway_MQB
+ SG_ ServiceDisplayActive : 12|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ LowOilWarning : 13|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OilSensorFault : 14|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ VehicleTilt : 15|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OilLevel : 16|4@1+ (12.5,0) [0|100] "Unit_PerCent" Gateway_MQB
+ SG_ HWPStatus : 20|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ OilSystemActive : 24|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ BelowOperatingTemp : 25|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OilOverfillWarning : 26|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ EngineRunning : 27|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HybridText1 : 28|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HybridText2 : 29|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HybridText3 : 30|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HybridText4 : 31|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ EngineStartText : 32|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ HybridText5 : 36|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HybridText6 : 37|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ HybridText7 : 38|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ParticleFilterRegenText : 41|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OilQuantity : 43|5@1+ (125,0) [0|3875] "Unit_MilliLiter" Gateway_MQB
+ SG_ SystemLamp : 48|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OBD2Lamp : 49|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OverheatLamp : 50|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ParticleFilterLamp : 51|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ WinterDriveProgram : 52|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ OilLevelUnavailable : 53|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OilTopUpDisplay : 54|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OverfillDisabled : 55|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ OilUnderfillWarning : 56|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ FuelCapLamp : 57|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ FuelCapWarningText : 58|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ EngineOilPressureWarning : 60|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 1601 EngineCode_01: 8 Engine_Diesel_MQB
+ SG_ EngineCodeCRC : 0|8@1+ (1,0) [0|255] "" Gateway_MQB
+ SG_ EngineCodeCounter : 8|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ TorqueFactor : 12|2@1+ (1,0) [0|3] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ HybridVehicle : 14|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ EngineCode : 16|8@1+ (1,0) [0|255] "" Gateway_MQB,SAK_MQB
+ SG_ GearboxCode : 24|6@1+ (1,0) [0|63] "" Gateway_MQB
+ SG_ StartStopCoded : 30|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ CylinderCount : 32|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ FuelType : 36|4@1+ (1,0) [0|15] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ Displacement : 40|7@1+ (0.1,0) [0|12.7] "Unit_Liter" Gateway_MQB
+ SG_ IntakeSystem : 47|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ EnginePower : 48|9@1+ (1,0) [0|511] "Unit_KiloWatt" Gateway_MQB
+ SG_ EOBDEmissionType : 57|1@1+ (1,0) [0|1] "" BMS_MQB,Gateway_MQB,LEH_MQB
+ SG_ OBDEmissionType : 58|1@1+ (1,0) [0|1] "" BMS_MQB,Gateway_MQB,LEH_MQB
+ SG_ DPFInstalled : 59|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ TSKCoding : 60|3@1+ (1,0) [0|7] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ InjectionType : 63|1@1+ (1,0) [0|1] "" Gateway_MQB
+
+BO_ 157 Engine_Hybrid_01: 8 Engine_Hybrid_MQB
+ SG_ HybridEngineCRC : 0|8@1+ (1,0) [0|255] "" Gearbox_DQ_Hybrid_MQB
+ SG_ HybridEngineCounter : 8|4@1+ (1,0) [0|15] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB
+ SG_ ActualK0Status : 12|2@1+ (1,0) [0|3] "" Gearbox_DQ_Hybrid_MQB
+ SG_ MaxIndicatedEngineTorque : 16|10@1+ (1,0) [0|1021] "Unit_NewtoMeter" Gearbox_DQ_Hybrid_MQB
+ SG_ TargetState : 26|3@1+ (1,0) [0|7] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB
+ SG_ StartMode : 29|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ StartModePQ3x : 32|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB
+ SG_ StopMode : 33|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB
+ SG_ EngineTorque_oE : 40|10@1+ (1,-100) [-100|922] "Unit_NewtoMeter" Gearbox_DQ_Hybrid_MQB
+ SG_ EngineActive : 50|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB
+ SG_ ShiftInhibit : 51|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB
+
+BO_ 811 Engine_Hybrid_02: 8 Engine_Hybrid_MQB
+ SG_ ElectricFactor : 12|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB
+ SG_ CombustionEngineRPM : 16|16@1+ (0.25,0) [0|16256] "Unit_MinutInver" Gearbox_DQ_Hybrid_MQB
+ SG_ LowSpeedMode : 32|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB
+
+BO_ 2600468501 NMH_Airbag_01: 8 Airbag_MQB
+ SG_ SNI : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ NMState : 16|6@1+ (1,0) [0|63] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VehicleWakeup : 22|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ Wakeup : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ ActiveTerminal15 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveDiagnostics : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveMinTime : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UDS_CC : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2600468604 NMH_ElectricMotor_01: 8 LEH_MQB
+ SG_ SNI : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ NMState : 16|6@1+ (1,0) [0|63] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VehicleWakeup : 22|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ Wakeup : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ ActiveTerminal15 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveDiagnostics : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveMinTime : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EEPROMDataRunOn : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UDS_CC : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2600468496 NMH_Gateway: 8 Gateway_MQB
+ SG_ SNI : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ NMState : 16|6@1+ (1,0) [0|63] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VehicleWakeup : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Wakeup : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ ActiveTerminal15 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveDiagnostics : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveMinTime : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACANActivity : 35|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ FCANActivity : 36|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ KCANActivity : 37|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ICANActivity : 38|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DiagnosticCANActivity : 39|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ECANActivity : 40|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EnergyLINActivity : 41|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ControlLINActivity : 42|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EMActivity : 43|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EMRunOn : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ShutdownRunOn : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ VoltageMeasurementRunOn : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ WakeupMonitorRunOn : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UDS_CC : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2600468599 NMH_Gearbox_01: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ SNI : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ NMState : 16|6@1+ (1,0) [0|63] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VehicleWakeup : 22|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ Wakeup : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ ActiveTerminal15 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveDiagnostics : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveMinTime : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveSpeedAboveZero : 35|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActivePositionDetection : 36|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveEnvironment : 37|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EEPROMDataRunOn : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UDS_CC : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2600468603 NMH_Hybrid_01: 8 BMS_MQB
+ SG_ SNI : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ NMState : 16|6@1+ (1,0) [0|63] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VehicleWakeup : 22|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ Wakeup : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ ActiveTerminal15 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveDiagnostics : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveMinTime : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EEPROMDataRunOn : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ FanRunOn : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UDS_CC : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2600468598 NMH_Engine_01: 8 Engine_Diesel_MQB
+ SG_ SNI : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ NMState : 16|6@1+ (1,0) [0|63] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB,Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ VehicleWakeup : 22|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ Wakeup : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ ActiveTerminal15 : 32|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveDiagnostics : 33|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveMinTime : 34|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveHVShutdown : 35|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ FuelPumpPrerun : 36|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ActiveParkingHeater : 37|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RadiatorFanRunOn : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DiagnosticsRunOn : 49|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ImmobilizerRunOn : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EEPROMRunOn : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ OtherRunOn : 52|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ UDS_CC : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 913 OBD_01: 8 Engine_Diesel_MQB
+ SG_ CalculatedLoad : 0|8@1+ (0.39215686275,0) [0|100] "Unit_PerCent" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ EngineCoolantTemperature : 8|8@1+ (1,-40) [-40|215] "Unit_DegreCelsi" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ AbsoluteThrottlePosition : 16|8@1+ (0.39215686275,0) [0|100] "Unit_PerCent" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ AbsoluteLoad : 24|16@1+ (0.39215686275,0) [0|25700] "Unit_PerCent" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ AbsolutePedalPosition : 40|8@1+ (0.39215686275,0) [0|100] "Unit_PerCent" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ ColdStartDenominator : 59|1@1+ (1,0) [0|1] "" BMS_MQB,LEH_MQB
+ SG_ MinimumTrip : 60|1@1+ (1,0) [0|1] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ DrivingCycle : 61|1@1+ (1,0) [0|1] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ WarmUpCycle : 62|1@1+ (1,0) [0|1] "" BMS_MQB,Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+ SG_ NormalizedTrip : 63|1@1+ (1,0) [0|1] "" BMS_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB,LEH_MQB
+
+BO_ 1630 OBD_FuelSender_01: 8 Gateway_MQB
+ SG_ SenderFault1 : 0|4@1+ (1,0) [0|15] "" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SenderFault2 : 4|4@1+ (1,0) [0|15] "" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SenderFault3 : 8|4@1+ (1,0) [0|15] "" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ SenderFault4 : 12|4@1+ (1,0) [0|15] "" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RawSender1 : 16|12@1+ (0.5,0) [0|2047.5] "Unit_Ohm" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RawSender2 : 28|12@1+ (0.5,0) [0|2047.5] "Unit_Ohm" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RawSender3 : 40|12@1+ (0.5,0) [0|2047.5] "Unit_Ohm" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ RawSender4 : 52|12@1+ (0.5,0) [0|2047.5] "Unit_Ohm" Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 1437 RemoteStart_KeyFob: 8 Gateway_MQB
+ SG_ ButtonCode1 : 0|8@1+ (1,0) [0|255] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ ButtonCode2 : 8|8@1+ (1,0) [0|255] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ ButtonCodeMask : 16|8@1+ (1,0) [0|255] "" Engine_Diesel_MQB,Engine_Gasoline_MQB
+
+BO_ 984 RGS_FL_01: 8 Airbag_MQB
+ SG_ Text : 12|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ DriveProfile : 14|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ DriveProfileStatus : 18|2@1+ (1,0) [0|3] "" Gateway_MQB
+ SG_ Active : 21|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PreCrashSeatActuator : 25|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PreCrashSunroofActuator : 26|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PreCrashWindowActuator : 27|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PreCrashHazardActuator : 28|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PreCrashBase : 32|8@1+ (1,0) [0|255] "" Gateway_MQB
+ SG_ PreCrashFront : 40|8@1+ (1,0) [0|255] "" Gateway_MQB
+ SG_ PreCrashRear : 48|8@1+ (1,0) [0|255] "" Gateway_MQB
+
+BO_ 1528 SAK_01: 8 SAK_MQB
+ SG_ DriveProfile : 16|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ DriveProfileStatus : 20|2@1+ (1,0) [0|3] "" Gateway_MQB
+
+BO_ 1313 ParkingHeater_01: 8 Gateway_MQB
+ SG_ RemoteOn : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ RemoteOff : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AuxiliaryHeating : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ LED : 3|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ PumpOn : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Blower : 5|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ FuelPumpCommand : 6|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ StartPending : 7|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ValveOpeningTime : 8|6@1+ (1,0) [0|63] "Unit_Minut" Vector__XXX
+ SG_ ValveStatus : 14|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ HeatInput : 16|6@1+ (1,0) [0|63] "" Vector__XXX
+ SG_ FuelConsumption : 24|13@1+ (1,0) [0|8191] "Unit_MilliLiter" Vector__XXX
+ SG_ FaultStatus : 37|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ HeatingPower : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ WaterTemperature : 48|8@1+ (0.75,-40) [-40|142.25] "Unit_DegreCelsi" Vector__XXX
+ SG_ EnginePreheat : 59|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ServiceMode : 60|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ WasActive : 61|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ ConsumptionOverflow : 62|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ServiceFault : 63|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1172 STS_01: 8 Gateway_MQB
+ SG_ STS_CRC : 0|8@1+ (1,0) [0|255] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ STS_Counter : 8|4@1+ (1,0) [0|15] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ CarNotUnderTheft : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ CarUnderTheft : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ StarterLock : 15|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ TypeCoding : 16|5@1+ (1,0) [0|31] "" Vector__XXX
+ SG_ LINActive : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ ParkingLights : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ DrivingLights : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ SilentAlarm : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Text : 27|4@1+ (1,0) [0|15] "" Vector__XXX
+ SG_ ChargingRelay : 38|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Buzzer : 48|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ AlarmIndicators : 50|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ EmergencyStart : 51|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Horn : 55|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ NeutralSwitching : 56|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+
+BO_ 1413 SystemInfo_01: 8 Gateway_MQB
+ SG_ CombinedECUFault : 0|6@1+ (1,0) [0|60] "" Vector__XXX
+ SG_ RollerMode : 6|2@1+ (1,0) [0|3] "" Vector__XXX
+ SG_ QRSMode : 8|1@1+ (1,0) [0|1] "" Engine_Diesel_MQB,Engine_Hybrid_MQB,Engine_Gasoline_MQB
+ SG_ TMode : 9|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ NWDF : 10|1@1+ (1,0) [0|1] "" SAK_MQB
+ SG_ NWDFValid : 11|1@1+ (1,0) [0|1] "" SAK_MQB
+ SG_ CombinedFault : 12|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ GatewayServiceFault : 13|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus01 : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus02 : 17|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus03 : 18|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus04 : 19|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus05 : 20|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus06 : 21|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus07 : 22|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus08 : 23|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus09 : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus10 : 25|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus11 : 26|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus12 : 27|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus13 : 28|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus14 : 29|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Bus15 : 30|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 288 TSK_06: 8 Engine_Diesel_MQB
+ SG_ TSK_CRC : 0|8@1+ (1,0) [0|255] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ TSK_Counter : 8|4@1+ (1,0) [0|15] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ WheelBrakeTorque : 12|12@1+ (8,0) [0|32760] "Unit_NewtoMeter" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ Status : 24|3@1+ (1,0) [0|7] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ SpeedLimitActive : 27|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ ESPStandbyRequest : 28|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ DecelRequestEnable : 30|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ LimiterSelected : 31|1@1+ (1,0) [0|1] "" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ GearboxLongitudinalAccel : 48|9@1+ (0.024,-2.016) [-2.016|10.224] "Unit_MeterPerSeconSquar" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ ForcedESPActivation : 57|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ PermittedControlError : 58|6@1+ (0.024,0) [0|1.512] "Unit_MeterPerSeconSquar" Gateway_MQB,Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 798 TSK_07: 8 Engine_Diesel_MQB
+ SG_ TSK_CRC : 0|8@1+ (1,0) [0|255] "" Gateway_MQB
+ SG_ TSK_Counter : 8|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ DesiredSpeed : 12|10@1+ (0.32,0) [0|326.72] "Unit_KiloMeterPerHour" Gateway_MQB
+ SG_ PrimaryDisplayText : 48|5@1+ (1,0) [0|31] "" Gateway_MQB
+ SG_ LimiterDisplay : 55|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ DisplayStatus : 61|3@1+ (1,0) [0|7] "" Gateway_MQB
+
+BO_ 1716 VIN_01: 8 Gateway_MQB
+ SG_ VIN_MUX M : 0|2@1+ (1,0) [0|3] "" Airbag_MQB
+ SG_ KS_Secret1 m0 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ VIN_4 m1 : 8|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_11 m2 : 8|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ KS_Secret2 m0 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ VIN_5 m1 : 16|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_12 m2 : 16|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ KS_Secret3 m0 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ VIN_6 m1 : 24|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_13 m2 : 24|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ KS_Secret4 m0 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ VIN_7 m1 : 32|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_14 m2 : 32|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_1 m0 : 40|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_8 m1 : 40|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_15 m2 : 40|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_2 m0 : 48|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_9 m1 : 48|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_16 m2 : 48|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_3 m0 : 56|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_10 m1 : 56|8@1+ (1,0) [0|255] "" Airbag_MQB
+ SG_ VIN_17 m2 : 56|8@1+ (1,0) [0|255] "" Airbag_MQB
+
+BO_ 175 GearSelector_03: 4 GearSelector_MQB
+ SG_ LockStatus : 0|3@1+ (1,0) [0|7] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ Initialization : 3|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ RawSensorPosition : 4|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ SelectorCounter : 8|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ RawSensorPositionInverted : 12|4@1+ (1,0) [0|15] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ TestResult : 16|8@1+ (1,0) [0|255] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ TestActive : 24|1@1+ (1,0) [0|1] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+ SG_ Status : 25|7@1+ (1,0) [0|127] "" Gearbox_DQ_Hybrid_MQB,Gearbox_DQ_MQB
+
+BO_ 916 GearDisplay_03: 8 Gearbox_DQ_Hybrid_MQB
+ SG_ GearDisplayCRC : 0|8@1+ (1,0) [0|255] "" Gateway_MQB
+ SG_ GearDisplayCounter : 8|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ GearRange : 12|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ TargetRange : 16|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ TransmissionWarning : 20|4@1+ (1,0) [0|15] "" Gateway_MQB
+ SG_ EngagedGear : 24|4@1+ (1,0) [0|15] "" Gateway_MQB,Engine_Diesel_MQB,Engine_Gasoline_MQB
+ SG_ GearboxText : 28|3@1+ (1,0) [0|7] "" Gateway_MQB
+ SG_ CoastingActive : 31|1@1+ (1,0) [0|1] "" Gateway_MQB
+ SG_ ShiftPattern : 32|5@1+ (1,0) [0|31] "" Gateway_MQB
+
+BO_ 1602 ServiceInterval_01: 8 Engine_Diesel_MQB
+ SG_ WearIndex : 0|16@1+ (2e-8,0) [0|0.00131068] "" Gateway_MQB
+ SG_ SootIndex : 16|16@1+ (2e-8,0) [0|0.00131068] "" Gateway_MQB
+ SG_ MinTime : 32|6@1+ (1,0) [0|63] "Unit_Month" Gateway_MQB
+ SG_ MaxTime : 40|6@1+ (1,0) [0|63] "Unit_Month" Gateway_MQB
+ SG_ MinDistance : 48|7@1+ (1000,0) [0|127000] "Unit_KiloMeter" Gateway_MQB
+ SG_ MaxDistance : 56|7@1+ (1000,0) [0|127000] "Unit_KiloMeter" Gateway_MQB
+
+BO_ 294 HCA_01: 8 XXX
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ COUNTER : 8|4@1+ (1,0) [0|255] "" XXX
+ SG_ SET_ME_0X3 : 12|4@1+ (1,0) [0|15] "" XXX
+ SG_ Assist_Torque : 16|14@1+ (1,0) [0|300] "Nm" XXX
+ SG_ Assist_Requested : 30|1@1+ (1,0) [0|1] "" XXX
+ SG_ Assist_TorqueSign : 31|1@1+ (1,0) [0|1] "" XXX
+ SG_ HCA_Available : 32|1@1+ (1,0) [0|1] "" XXX
+ SG_ HCA_Standby : 33|1@1+ (1,0) [0|1] "" XXX
+ SG_ HCA_Active : 34|1@1+ (1,0) [0|1] "" XXX
+ SG_ SET_ME_0XFE : 40|8@1+ (1,0) [0|255] "" XXX
+ SG_ SET_ME_0X07 : 48|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 159 EPS_01: 8 XXX
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ Steering_Wheel_Angle : 16|13@1+ (0.15,0) [0|16383] "Unit_DegreOfArc" XXX
+ SG_ SteeringWheelAngleSign : 31|1@1+ (1,0) [0|1] "" XXX
+ SG_ HCA_Active : 34|1@1+ (1,0) [0|1] "" XXX
+ SG_ HCA_Standby : 33|1@1+ (1,0) [0|1] "" XXX
+ SG_ Unknown_Status2 : 63|1@1+ (1,0) [0|1] "" XXX
+ SG_ HCA_Ready : 32|1@1+ (1,0) [0|3] "" XXX
+ SG_ Driver_Strain : 40|13@1+ (1,0) [0|255] "Nm" XXX
+ SG_ DriverTorqueSign : 55|1@1+ (1,0) [0|1] "" XXX
+ SG_ Unknown_Status1 : 62|1@1+ (1,0) [0|1] "" XXX
+
+BO_ 286 VehicleSpeed: 8 XXX
+ SG_ VehicleSpeed_CRC : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ VehicleSpeedCounter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ Speed : 52|12@1+ (0.125,0) [0|1] "" XXX
+
+BO_ 919 LDW_02: 8 XXX
+ SG_ LDW_DLC : 40|8@1+ (0.01,0) [0|255] "m" XXX
+ SG_ LDW_TLC : 48|5@1+ (0.05,0) [0|255] "Seconds" XXX
+ SG_ LDW_Unknown : 14|2@1+ (1,0) [0|3] "" XXX
+ SG_ Alert_Message : 16|4@1+ (1,0) [0|15] "" XXX
+ SG_ LDW_Direction : 20|1@1+ (1,0) [0|1] "" XXX
+ SG_ Right_Lane_Status : 36|2@1+ (1,0) [0|3] "" XXX
+ SG_ Left_Lane_Status : 38|2@1+ (1,0) [0|3] "" XXX
+ SG_ ClusterLampOrange : 61|1@1+ (1,0) [0|1] "" XXX
+ SG_ ClusterLampGreen : 62|1@1+ (1,0) [0|1] "" XXX
+
+BO_ 780 ACC_02: 8 XXX
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ SetSpeed : 12|10@1+ (0.08865,0) [0|90.68] "Unit_MeterPerSecond" XXX
+ SG_ Collision1 : 23|1@1+ (1,0) [0|1] "" XXX
+ SG_ FollowingDistance : 24|10@1+ (0.1,0) [0|102.3] "m" XXX
+ SG_ ACC_MinusInv : 36|2@1+ (1,0) [0|3] "" XXX
+ SG_ ACC_Minus : 38|2@1+ (1,0) [0|3] "" XXX
+ SG_ Collision2 : 40|1@1+ (1,0) [0|1] "" XXX
+ SG_ EngineBitB5_1 : 41|1@1+ (1,0) [0|1] "" XXX
+ SG_ Enable1 : 42|1@1+ (1,0) [0|1] "" XXX
+ SG_ SpeedometerLED : 43|1@1+ (1,0) [0|1] "" XXX
+ SG_ LeverAck : 44|1@1+ (1,0) [0|1] "" XXX
+ SG_ Enable1Inverted : 45|1@1+ (1,0) [0|1] "" XXX
+ SG_ FollowingVehicle : 46|1@1+ (1,0) [0|1] "" XXX
+ SG_ EngineBitB5_7 : 47|1@1+ (1,0) [0|1] "" XXX
+ SG_ SetDistance : 48|4@1+ (1,0) [0|15] "" XXX
+ SG_ Lever : 56|4@1+ (1,0) [0|15] "" XXX
+
+BO_ 302 ACC_07: 8 XXX
+ SG_ ACC07Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ ACC07CRC : 0|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 264 Suspension_01: 8 XXX
+ SG_ SuspensionCounter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ SuspensionCRC : 0|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 695 RCTA_01: 8 XXX
+ SG_ RCTACounter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ RCTACRC : 0|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 783 SWA_01: 8 XXX
+ SG_ SWACounter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ SWACRC : 0|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 804 ACC_04: 8 XXX
+ SG_ ACC04CRC : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ ACC04Counter : 8|4@1+ (1,0) [0|15] "" XXX
+
+BO_ 917 LWR_AFS_01: 8 XXX
+
+BO_ 991 Gateway_76: 8 XXX
+
+BO_ 997 DriverDoorModule_02: 8 XXX
+ SG_ DriverDoorCounter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ DriverDoorCRC : 0|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 1175 ParkingAid_01: 8 XXX
+
+BO_ 427 ESP_33: 8 XXX
+ SG_ ESP33Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ ESP33CRC : 0|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 418 ESP_15: 8 XXX
+ SG_ ESP15CRC : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ ESP15Counter : 8|4@1+ (1,0) [0|15] "" XXX
+
+BO_ 1122 PSD_04: 8 XXX
+ SG_ PSD_Object_Index : 0|6@1+ (1,0) [0|63] "" XXX
+
+BO_ 1123 PSD_05: 8 XXX
+ SG_ PSD_Current_Route_Index : 0|6@1+ (1,0) [0|63] "" XXX
+ SG_ Route_Distance_Remaining : 8|5@1+ (1,0) [0|31] "" XXX
+
+BO_ 1124 PSD_06: 8 XXX
+
+BO_ 988 Gateway_73: 8 XXX
+
+BO_ 792 CameraStatus: 8 XXX
+
+BO_ 981 LightRequest_01: 8 XXX
+
+BO_ 1440 RLS_01: 8 XXX
+
+BO_ 870 IndicatorModes_02: 8 XXX
+
+BO_ 1385 HVEM_04: 8 XXX
+
+BO_ 1605 FLA_01: 8 XXX
+
+BO_ 1624 FrontLights_01: 8 XXX
+
+BO_ 1646 Climate_03: 8 XXX
+
+BO_ 1720 Cluster_03: 8 XXX
+
+BO_ 391 EV_Gearshift: 8 XXX
+ SG_ CHECKSUM : 0|8@1+ (1,0) [0|255] "" XXX
+ SG_ COUNTER : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ GearPosition : 16|4@1+ (1,0) [0|255] "" XXX
+ SG_ RegenBrakingMode : 12|2@1+ (1,0) [0|3] "" XXX
+
+CM_ SG_ 173 COUNTERXX "Message not renamed to COUNTER because J533 rate-limiting makes it look like messages are being lost";
+CM_ SG_ 134 SteeringWheelAngle "Steering angle WITH variable ratio effect included";
+CM_ SG_ 294 SET_ME_0X3 "May be zero when sent by older cameras";
+CM_ SG_ 294 SET_ME_0X07 "May be zero when sent by older cameras";
+CM_ SG_ 294 SET_ME_0XFE "May be zero when sent by older cameras";
+CM_ SG_ 294 Assist_Torque "Heading control input, torque";
+CM_ SG_ 294 Assist_TorqueSign "Heading control input, direction (sign)";
+CM_ SG_ 294 HCA_Available "Must be 1 for steering rack to accept HCA commands";
+CM_ SG_ 159 HCA_Ready "1 if HCA is okay, 0 if the rack doesn't have HCA configured or a timer/constraint has been violated, rack will not respond to HCA commands";
+CM_ SG_ 159 Driver_Strain "Steering input by driver, torque";
+CM_ SG_ 159 DriverTorqueSign "Steering input by driver, sign (direction)";
+CM_ SG_ 159 Steering_Wheel_Angle "Steering angle WITHOUT variable ratio effect included";
+CM_ SG_ 919 LDW_DLC "Probable DLC (distance to line crossing)";
+CM_ SG_ 919 LDW_TLC "Probable TLC (time to line crossing)";
+CM_ SG_ 919 LDW_Unknown "Might be a steering pressed / driver active flag";
+CM_ SG_ 919 Alert_Message "Static table of alert messages to be invoked in the instrument cluster, some with or without beeps, 0 = no current message";
+CM_ SG_ 919 LDW_Direction "Left/right indicator for DLC and TLC";
+CM_ SG_ 919 Right_Lane_Status "Display brightness range, 0 = no lane, 3 = full brightness";
+CM_ SG_ 919 Left_Lane_Status "Display brightness range, 0 = no lane, 3 = full brightness";
+CM_ SG_ 919 ClusterLampOrange "Enables orange LDW light in instrument cluster";
+CM_ SG_ 919 ClusterLampGreen "Enables green LDW light in instrument cluster";
+CM_ SG_ 780 FollowingVehicle "Following another vehicle";
+CM_ SG_ 780 SetDistance "Set following distance";
+CM_ SG_ 780 FollowingDistance "Following distance";
+CM_ SG_ 780 SetSpeed "ACC set speed";
+CM_ SG_ 391 GearPosition "Traditional PRND plus B-mode aggressive regen, B-mode mapped to Drive";
+CM_ SG_ 960 Terminal15 "Indicates ignition on";
+VAL_ 173 GearRange 5 "P" 6 "R" 7 "N" 8 "D" 9 "S" 10 "E" 14 "T";
+VAL_ 391 GearPosition 2 "P" 3 "R" 4 "N" 5 "D" 6 "D";
+VAL_ 391 RegenBrakingMode 0 "default" 1 "B1" 2 "B2" 3 "B3";

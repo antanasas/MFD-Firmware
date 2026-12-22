@@ -1,0 +1,1050 @@
+VERSION ""
+
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+
+BS_:
+
+BU_: XXX
+
+
+BO_ 1394 IgnitionSwitch_1: 2 XXX
+ SG_ IgnitionSwitch_DTC : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 8|7@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal_15_SV : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_03 : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal_P_ParkingLights : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal_50_Starter : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal_X_Cranking : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal_15_IgnitionOn : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ KeyInserted : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1336 Wipers_1: 2 XXX
+ SG_ RearWiperBlocked : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 12|3@1+ (1,0) [0|0] "" XXX
+ SG_ Wiper_DTC : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearWiperCommand : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearWasherCommand : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearWiperOn : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontWiperBlocked : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ NozzleHeaterStatus : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontWiperParkPosition : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontWiperFastCommand : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontWiperNormalCommand : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontWasherCommand : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontWiperOn : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1464 Immobilizer_1: 2 XXX
+ SG_ ImmobilizerTextBits : 8|8@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 1|7@1+ (1,0) [0|0] "" XXX
+ SG_ ImmobilizerLED : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1096 GearSelector_1: 4 XXX
+ SG_ Reserved_01 : 29|3@1+ (1,0) [0|0] "" XXX
+ SG_ TestActive : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 24|4@1+ (1,0) [0|15] "" XXX
+ SG_ TestResult : 16|8@1+ (1,0) [0|255] "" XXX
+ SG_ SelectorFault : 8|8@1+ (1,0) [0|0] "" XXX
+ SG_ SelectorPosition : 4|4@1+ (1,0) [0|0] "" XXX
+ SG_ SelectorInitialization : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftLockPosition : 0|3@1+ (1,0) [0|0] "" XXX
+
+BO_ 1496 InstalledModules_1: 8 XXX
+ SG_ TV_Tuner : 63|1@1+ (1,0) [0|0] "" XXX
+ SG_ DSP : 62|1@1+ (1,0) [0|0] "" XXX
+ SG_ CDChanger : 61|1@1+ (1,0) [0|0] "" XXX
+ SG_ VoiceInput : 60|1@1+ (1,0) [0|0] "" XXX
+ SG_ Telematics : 59|1@1+ (1,0) [0|0] "" XXX
+ SG_ Navigation : 58|1@1+ (1,0) [0|0] "" XXX
+ SG_ Phone : 57|1@1+ (1,0) [0|0] "" XXX
+ SG_ Radio : 56|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontMMI : 55|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearMMI : 54|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 53|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearLeftClimatePanel : 52|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 50|2@1+ (1,0) [0|0] "" XXX
+ SG_ FuelSender : 49|1@1+ (1,0) [0|0] "" XXX
+ SG_ AutoHeadlights : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ MemoryBehindDriver : 47|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearSeatMemory : 46|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerSeatMemory : 45|1@1+ (1,0) [0|0] "" XXX
+ SG_ TrailerModule : 44|1@1+ (1,0) [0|0] "" XXX
+ SG_ EnergyManagement : 43|1@1+ (1,0) [0|0] "" XXX
+ SG_ WiperModule : 42|1@1+ (1,0) [0|0] "" XXX
+ SG_ KessyComfort : 41|1@1+ (1,0) [0|0] "" XXX
+ SG_ ConvertibleRoof : 40|1@1+ (1,0) [0|0] "" XXX
+ SG_ ParkingHeater : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_03 : 38|1@1+ (1,0) [0|0] "" XXX
+ SG_ ParkingAid : 37|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClimateComfort : 36|1@1+ (1,0) [0|0] "" XXX
+ SG_ Gateway : 35|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringColumn : 34|1@1+ (1,0) [0|0] "" XXX
+ SG_ TirePressure : 33|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClusterComfort : 32|1@1+ (1,0) [0|0] "" XXX
+ SG_ RoofModule : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ Memory : 30|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearRightDoor : 29|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearLeftDoor : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerDoor : 27|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverDoor : 26|1@1+ (1,0) [0|0] "" XXX
+ SG_ CentralBodyElectronics : 25|1@1+ (1,0) [0|0] "" XXX
+ SG_ BCM_Comfort : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_04 : 19|5@1+ (1,0) [0|0] "" XXX
+ SG_ StabilizerDisconnect : 18|1@1+ (1,0) [0|0] "" XXX
+ SG_ GearSelector : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ BatteryManager : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ DamperModule : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ LevelControl : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ KessyPowertrain : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeBooster : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ PowerSteering : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClusterPowertrain : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ InjectionPump : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringAngle : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ AWD : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ BCM_Powertrain : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ ADR : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ Airbag : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClimatronicPowertrain : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ ABS : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ TransmissionECU : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ EngineECU : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1488 SystemInfo_1: 6 XXX
+ SG_ PowertrainCAN41Major : 44|4@1+ (1,0) [0|15] "" XXX
+ SG_ PowertrainCAN41Minor : 40|4@1+ (1,0) [0|15] "" XXX
+ SG_ ComfortCAN41Major : 36|4@1+ (1,0) [0|15] "" XXX
+ SG_ ComfortCAN41Minor : 32|4@1+ (1,0) [0|15] "" XXX
+ SG_ Reserved_01 : 30|1@1+ (1,0) [0|0] "" XXX
+ SG_ FourDoors : 29|1@1+ (1,0) [0|0] "" XXX
+ SG_ RightHandDrive : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ VehicleIndex : 24|4@1+ (1,0) [0|0] "" XXX
+ SG_ VehicleGeneration : 20|4@1+ (1,0) [0|15] "" XXX
+ SG_ VehicleVariant : 16|4@1+ (1,0) [0|15] "" XXX
+ SG_ VehicleMake2 : 12|4@1+ (1,0) [0|15] "" XXX
+ SG_ VehicleClass : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ InstallationInfoValid : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ InfotainmentCANInstalled : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ InfotainmentCANDiagnostics : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ InfotainmentCANSleep : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ ComfortCANDiagnostics : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ ComfortCANSleep : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ PowertrainCANDiagnostics : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ ExternalCANConnected : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 268 Slave_1: 8 XXX
+ SG_ ReducedTorqueTargetDelta : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ ThrottleAngleDelta : 32|16@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 25|7@1+ (1,0) [0|0] "" XXX
+ SG_ IgnitionAngleDelta : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ DVE_BatteryEnable : 23|1@1+ (1,0) [0|0] "" XXX
+ SG_ ThrottleTargetLimit : 22|1@1+ (1,0) [0|0] "" XXX
+ SG_ InjectionInhibitLearn : 21|1@1+ (1,0) [0|0] "" XXX
+ SG_ MasterDetected : 20|1@1+ (1,0) [0|0] "" XXX
+ SG_ TorqueOutputFault : 19|1@1+ (1,0) [0|0] "" XXX
+ SG_ GearboxTorqueFault : 18|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeMessageFault : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ IndicatedActualTorque : 0|16@1+ (0.0015259,0) [0|99.998] "%" XXX
+ SG_ BrakeMessageTimeout : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1332 SeatInfo: 2 XXX
+ SG_ PassengerSeatPositionDetected : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerSeatFrontThird : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverSeatPositionDetected : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverSeatFrontThird : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ Checksum : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 1810 PumpECU_3: 2 XXX
+ SG_ SelfTestResult : 0|16@1+ (1,0) [0|0] "" XXX
+
+BO_ 1298 PumpECU_2: 8 XXX
+ SG_ RAM_Data4 : 48|16@1+ (1,0) [0|0] "" XXX
+ SG_ RAM_Data3 : 32|16@1+ (1,0) [0|0] "" XXX
+ SG_ RAM_Data2 : 16|16@1+ (1,0) [0|0] "" XXX
+ SG_ RAM_Data1 : 0|16@1+ (1,0) [0|0] "" XXX
+
+BO_ 274 PumpECU_1: 8 XXX
+ SG_ PumpTemperature_2_1 : 48|16@1+ (0.0625,0) [0|4096] "K" XXX
+ SG_ PumpTemperature_3_2_2 : 44|12@1+ (1,0) [0|0] "" XXX
+ SG_ CylinderCounter : 43|3@1+ (1,0) [1|8] "count" XXX
+ SG_ ActuationDuration : 32|11@1+ (0.0469,0) [0|96] "NW" XXX
+ SG_ CamshaftRPM : 20|12@1+ (4,0) [0|16380] "rpm" XXX
+ SG_ PumpStatusWord : 0|20@1+ (1,0) [0|0] "" XXX
+
+BO_ 1300 NOx_1: 8 XXX
+ SG_ NOxOBD : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 53|3@1+ (1,0) [0|0] "" XXX
+ SG_ IP2 : 52|1@1+ (1,0) [0|0] "" XXX
+ SG_ IP1 : 51|1@1+ (1,0) [0|0] "" XXX
+ SG_ IP0 : 50|1@1+ (1,0) [0|0] "" XXX
+ SG_ NOxSensorHeater : 49|1@1+ (1,0) [0|0] "" XXX
+ SG_ NOxOffsetCorrection : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 43|5@1+ (1,0) [0|0] "" XXX
+ SG_ BinaryOxygen : 32|11@1+ (1,-200) [-200|1847] "mV" XXX
+ SG_ Reserved_03 : 27|5@1+ (1,0) [0|0] "" XXX
+ SG_ LinearOxygen : 16|11@1+ (1,0) [0|2047] "1000/Lambd" XXX
+ SG_ Reserved_04 : 11|5@1+ (1,0) [0|0] "" XXX
+ SG_ NOxSignal : 0|11@1+ (1,0) [0|2047] "ppm" XXX
+
+BO_ 1424 RideHeight_1: 6 XXX
+ SG_ LoadState : 40|8@1+ (1,0) [0|253] "payload" XXX
+ SG_ LevelControlDTC : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ SystemStatus : 38|1@1+ (1,0) [0|0] "" XXX
+ SG_ VehicleTypeReserve : 37|1@1+ (1,0) [0|0] "" XXX
+ SG_ VehicleType : 36|1@1+ (1,0) [0|0] "" XXX
+ SG_ TextBits : 32|4@1+ (1,0) [0|0] "" XXX
+ SG_ AdjustmentRL : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ AdjustmentRR : 30|1@1+ (1,0) [0|0] "" XXX
+ SG_ AdjustmentFL : 29|1@1+ (1,0) [0|0] "" XXX
+ SG_ AdjustmentFR : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ LowerVehicle : 27|1@1+ (1,0) [0|0] "" XXX
+ SG_ RaiseVehicle : 26|1@1+ (1,0) [0|0] "" XXX
+ SG_ AdjustmentActive : 25|1@1+ (1,0) [0|0] "" XXX
+ SG_ CompressorStartingSoon : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 23|1@1+ (1,0) [0|0] "" XXX
+ SG_ LevelButton : 22|1@1+ (1,0) [0|0] "" XXX
+ SG_ ParkingLevel : 21|1@1+ (1,0) [0|0] "" XXX
+ SG_ IntermediateLevel : 20|1@1+ (1,0) [0|0] "" XXX
+ SG_ LevelStates : 16|4@1+ (1,0) [0|0] "" XXX
+ SG_ EngineECURestriction : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ ESPInfluence : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ LevelWarningLamp : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 8|4@1+ (1,0) [0|15] "count" XXX
+ SG_ Checksum : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 1328 Navigation_1: 7 XXX
+ SG_ JunctionType : 54|2@1+ (1,0) [0|3] "" XXX
+ SG_ DistanceToJunction : 48|6@1+ (5,0) [0|315] "m" XXX
+ SG_ DistanceToCurve : 40|8@1+ (1,0) [0|255] "m" XXX
+ SG_ CurveDirectionAhead : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ CurveProfileAhead : 32|7@1+ (50,0) [0|6350] "m" XXX
+ SG_ NavigationFault : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ LaneCount_ZeroInvalid : 28|3@1+ (1,0) [1|7] "" XXX
+ SG_ RoadType : 24|4@1+ (1,0) [0|15] "" XXX
+ SG_ CountryCode : 16|8@1+ (1,0) [0|0] "" XXX
+ SG_ YawRateSign : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ YawRateFault : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ YawRate : 0|14@1+ (0.01,0) [0|100] "deg/s" XXX
+
+BO_ 1792 EngineECU_3: 3 XXX
+ SG_ ECUConfiguration : 16|8@1+ (1,0) [0|0] "" XXX
+ SG_ TDCPulsePosition : 0|16@1+ (0.01172,-384) [-384|384] "KW" XXX
+
+BO_ 1280 EngineECU_2: 8 XXX
+ SG_ RAM_Address4 : 48|16@1+ (1,0) [0|0] "" XXX
+ SG_ RAM_Address3 : 32|16@1+ (1,0) [0|0] "" XXX
+ SG_ RAM_Address2 : 16|16@1+ (1,0) [0|0] "" XXX
+ SG_ RAM_Address1 : 0|16@1+ (1,0) [0|0] "" XXX
+
+BO_ 256 EngineECU_1: 8 XXX
+ SG_ CrankshaftRPM : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ DeliveryStartTargetCrank : 40|16@1+ (0.01172,-384) [-384|384] "KW" XXX
+ SG_ DeliveryStartTargetCam : 28|12@1+ (0.01172,0) [0|768] "degNW" XXX
+ SG_ PilotInjectionTarget : 16|12@1+ (1,0) [0|0] "" XXX
+ SG_ InjectionQuantityTarget : 0|16@1+ (0.03125,0) [0|2047] "mg/stroke" XXX
+
+BO_ 1796 Engine_NOx: 8 XXX
+ SG_ Reserved_01 : 24|40@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 19|5@1+ (1,0) [0|0] "" XXX
+ SG_ HeaterPowerRequest : 18|1@1+ (1,0) [0|0] "" XXX
+ SG_ OffsetCorrectionPossible : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ OperatingRange : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ ExhaustTemperature : 8|8@1+ (5,-40) [-40|1230] "C" XXX
+ SG_ ExhaustPressure : 0|8@1+ (5,600) [600|1870] "mbar" XXX
+
+BO_ 900 EngineTorque: 8 XXX
+ SG_ TorqueDataInaccurate : 35|2@1+ (1,0) [0|0] "" XXX
+
+BO_ 1408 Engine_Flexia: 8 XXX
+ SG_ IntakeSystem m0 : 63|1@1+ (1,0) [0|0] "" XXX
+ SG_ Displacement m0 : 56|7@1+ (0.1,0) [0|12.7] "l" XXX
+ SG_ FillingCurveSlope m1 : 56|8@1+ (0.001,0) [0|0.255] "l/mm" XXX
+ SG_ CylinderCount m0 : 52|4@1+ (1,0) [0|15] "valves/cyl" XXX
+ SG_ TurboSootIndexFactor m1 : 50|6@1+ (0.1,0) [0|6.3] "" XXX
+ SG_ ValveCount m0 : 49|3@1+ (1,0) [0|7] "valves/cyl" XXX
+ SG_ WearIndexFactor m1 : 44|6@1+ (0.1,0) [0|6.3] "" XXX
+ SG_ ManufacturerCode m1 : 40|4@1+ (1,0) [0|15] "" XXX
+ SG_ EnginePower m0 : 40|9@1+ (1,0) [0|512] "KW" XXX
+ SG_ MaxTorque m0 : 32|8@1+ (10,0) [0|2550] "Nm" XXX
+ SG_ NormalizedConsumption m1 : 32|8@1+ (10,0) [0|2550] "L/cyl" XXX
+ SG_ OilLevelThreshold m1 : 24|8@1+ (0.25,0) [0|63.75] "cm" XXX
+ SG_ MaxNormalizedRPM m0 : 24|8@1+ (100,0) [0|25500] "rpm" XXX
+ SG_ WearIndex : 16|8@1+ (1,0) [0|254] "" XXX
+ SG_ SootIndex : 8|8@1+ (1,0) [0|254] "" XXX
+ SG_ CombustionType : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 4|3@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 1|3@1+ (1,0) [0|15] "" XXX
+ SG_ Multiplexer M : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1416 Engine_7: 8 XXX
+ SG_ Reserved_01 : 40|24@1+ (1,0) [0|0] "" XXX
+ SG_ BoostPressure : 32|8@1+ (0.01,0) [0|2.54] "bar" XXX
+ SG_ RPMGradientSign : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ RPMGradient : 24|7@1+ (1,0) [0|126] "rpm" XXX
+ SG_ AltitudeInfo : 16|8@1+ (0.00787,0) [0|2] "" XXX
+ SG_ DFM_Terminal : 8|8@1+ (0.4,0) [0|101.6] "%" XXX
+ SG_ PTC_GlowPlugsOff : 5|3@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ EngineDTC : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ SpeedLimiterStatus : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ SpeedLimiterAvailable : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ IdleRPMTargetAtMax : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1160 Engine_6: 8 XXX
+ SG_ Counter : 60|4@1+ (1,0) [0|15] "" XXX
+ SG_ Reserved_01 : 58|2@1+ (1,0) [0|0] "" XXX
+ SG_ OilTemperatureProtection : 57|1@1+ (1,0) [0|0] "" XXX
+ SG_ CruiseBrakeInterventionEnable : 56|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 40|16@1+ (1,0) [0|0] "" XXX
+ SG_ CruiseAccelTarget : 32|8@1+ (0.024,-3.984) [-3.984|2.112] "m/s2" XXX
+ SG_ AltitudeInfo : 24|8@1+ (0.00787,0) [0|2] "" XXX
+ SG_ ActualTorqueForGearbox : 16|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ TargetTorqueForGearbox : 8|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ Checksum : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 1152 Engine_5: 8 XXX
+ SG_ Checksum : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ EngineTextBits : 52|4@1+ (1,0) [0|0] "" XXX
+ SG_ DoubleTorque : 51|1@1+ (1,0) [0|0] "" XXX
+ SG_ CruiseMainSwitch : 50|1@1+ (1,0) [0|0] "" XXX
+ SG_ StarterDisengage : 49|1@1+ (1,0) [0|0] "" XXX
+ SG_ StarterEnable : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ ACPressure : 40|8@1+ (0.2,0) [0|50.8] "bar" XXX
+ SG_ RadiatorFanCommand : 32|8@1+ (0.4,0) [0|101.6] "%" XXX
+ SG_ ConsumptionOverflow : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ FuelConsumption : 16|15@1+ (1,0) [0|32767] "ul" XXX
+ SG_ ACCompressorPowerReduction : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ MapControlledCooling : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ ACCompressorOff : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ CatalystWarning : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ OBD2Lamp : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ ElectronicThrottleLamp : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ GlowPlugLamp : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ ChargingLamp : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ MuxCode M : 6|2@1+ (1,0) [0|0] "" XXX
+ SG_ MuxNormalizedConsumption m3 : 0|6@1+ (20,0) [0|1260] "L/cyl" XXX
+ SG_ MuxEngineType m2 : 0|6@1+ (1,0) [0|0] "" XXX
+ SG_ MuxRPMAtMaxTorque m1 : 0|6@1+ (100,0) [0|6300] "rpm" XXX
+ SG_ MuxMaxTorque m0 : 0|6@1+ (10,0) [0|630] "Nm" XXX
+
+BO_ 896 Engine_3: 8 XXX
+ SG_ ThrottlePotentiometer : 56|8@1+ (0.4,0) [0|101.6] "%" XXX
+ SG_ RequestedRPM : 48|8@1+ (25,0) [0|6350] "rpm" XXX
+ SG_ RPMIntervention : 40|8@1+ (0.392,0) [0|100] "%" XXX
+ SG_ NoStartStop : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ NoElectronicThrottle : 38|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_1 : 37|1@1+ (1,0) [0|0] "" XXX
+ SG_ RequestedWheelTorqueSign : 36|1@1+ (1,0) [0|0] "" XXX
+ SG_ RequestedWheelTorque : 24|12@1+ (0.39,0) [0|1597] "MDI" XXX
+ SG_ RawAcceleratorPedal : 16|8@1+ (0.4,0) [0|101.6] "%" XXX
+ SG_ IntakeAirTemperature : 8|8@1+ (0.75,-48) [-48|142.5] "" XXX
+ SG_ IntakeAirTempFault : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ EngineECULocked : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ ThrottleAngleInaccurate : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ PedalValueInaccurate : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ RequestedRPMPriority : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ OverheatProtection : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ GlowPlugMessage : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 648 Engine_2: 8 XXX
+ SG_ MinTorqueAtIgnition : 56|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ TorqueLimit : 48|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ IdleRPMTarget : 40|8@1+ (10,0) [0|2540] "rpm" XXX
+ SG_ CruiseSetSpeed : 32|8@1+ (1.28,0) [0|325] "km/h" XXX
+ SG_ VehicleSpeed : 24|8@1+ (1.28,0) [0|325] "km/h" XXX
+ SG_ CruiseStatus : 22|2@1+ (1,0) [0|0] "" XXX
+ SG_ OBD2FreezeFrame : 21|1@1+ (1,0) [0|0] "" XXX
+ SG_ NormalOperation : 20|1@1+ (1,0) [0|0] "" XXX
+ SG_ ACCommand : 19|1@1+ (1,0) [0|0] "" XXX
+ SG_ CoolantTemperatureFault : 18|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeTestSwitch : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeLightSwitch : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ CoolantTemperature : 8|8@1+ (0.75,-48) [-48|142.5] "" XXX
+ SG_ MuxCode M : 6|2@1+ (1,0) [0|0] "" XXX
+ SG_ MuxEngineCode m1 : 0|6@1+ (1,0) [0|0] "" XXX
+ SG_ MuxGearboxCode m2 : 0|6@1+ (1,0) [0|0] "" XXX
+ SG_ MuxMaxNormalizedTorque m3 : 0|6@1+ (10,0) [0|630] "Nm" XXX
+ SG_ MuxCANVersion m0 : 0|6@1+ (1,0) [0|0] "" XXX
+
+BO_ 640 Engine_1: 8 XXX
+ SG_ DriverTorqueRequest : 56|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ MechanicalTorqueLoss : 48|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ PedalOrThrottle : 40|8@1+ (0.4,0) [0|101.6] "%" XXX
+ SG_ InternalTorqueNoExternalInput : 32|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ EngineRPM : 16|16@1+ (0.25,0) [0|16256] "rpm" XXX
+ SG_ InternalEngineTorque : 8|8@1+ (0.39,0) [0|99] "MDI" XXX
+ SG_ TorqueDataInaccurate : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ GearboxTorqueInterventionFault : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeTorqueInterventionFault : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeMessageTimeout : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClutchSwitch : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ KickdownSwitch : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ PedalValueInaccurate M : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ IdleInfo : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 262 Master_3: 8 XXX
+ SG_ Reserved_01 : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ LinearizedEngineTemperature : 48|8@1+ (0.75,-48) [-48|143.25] "" XXX
+ SG_ IndicatedMaxSpeedTorqueTarget : 32|16@1+ (0.0015259,0) [0|100] "%" XXX
+ SG_ RelativeTorqueRequest : 16|16@1+ (0.003052,0) [0|200] "%" XXX
+ SG_ TorqueLossDelta : 0|16@1+ (0.003052,-100) [-100|100] "%" XXX
+
+BO_ 260 Master_2: 8 XXX
+ SG_ DVE_BatteryEnable : 45|1@1+ (1,0) [0|0] "" XXX
+ SG_ ThrottleTargetLimit : 44|1@1+ (1,0) [0|0] "" XXX
+ SG_ InjectionInhibitDVE_Learn : 43|1@1+ (1,0) [0|0] "" XXX
+ SG_ MasterDetected : 42|1@1+ (1,0) [0|0] "" XXX
+ SG_ SpeedLimitActive : 41|1@1+ (1,0) [0|0] "" XXX
+ SG_ CruiseFuelCutoffInhibit : 40|1@1+ (1,0) [0|0] "" XXX
+ SG_ PedalValueComplement : 24|16@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 16|8@1+ (1,0) [0|255] "" XXX
+ SG_ NormalizedPedalAngle : 0|16@1+ (0.001526,0) [0|100] "%" XXX
+
+BO_ 258 Master_1: 8 XXX
+ SG_ StationaryRPMTarget : 56|8@1+ (10,0) [0|2550] "rpm" XXX
+ SG_ IdleTorqueIntegral : 40|16@1+ (0.003052,-100) [-100|100] "%" XXX
+ SG_ IdleTorquePD : 24|16@1+ (0.003052,-100) [-100|100] "%" XXX
+ SG_ IdleTorqueAirPath : 8|16@1+ (0.003052,-100) [-100|100] "%" XXX
+ SG_ Reserved_01 : 4|4@1+ (1,0) [0|0] "" XXX
+ SG_ IdleControlActive : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ IdleIntegralActive : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ IdlePDActive : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ IdleControlEnableAfterStart : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1984 SteeringAngleCalibration: 2 XXX
+ SG_ Reserved_01 : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorID : 8|7@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 4|4@1+ (1,0) [0|0] "" XXX
+ SG_ CommandCodeWord : 0|4@1+ (1,0) [0|0] "" XXX
+
+BO_ 1986 SteeringAngleInit: 4 XXX
+ SG_ CodingBytes : 8|24@1+ (1,0) [0|0] "" XXX
+ SG_ InitIdentifier : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 192 SteeringAngle_1_RB: 2 XXX
+ SG_ Sign : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringAngle : 5|10@1+ (2.5,-720) [-720|720] "" XXX
+ SG_ SensorOK : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorCalibration : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ FineCheck : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ CoarseCheck : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 196 SteeringAngle_1_ITT: 2 XXX
+ SG_ Sign : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringAngle : 5|10@1+ (1.5,-768) [-768|766.5] "" XXX
+ SG_ SensorOK : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorCalibration : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorInitialization : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ FineCheck : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ CoarseCheck : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 194 SteeringAngle_1: 8 XXX
+ SG_ Checksum : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ CodingData : 48|8@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 44|4@1+ (1,0) [0|15] "" XXX
+ SG_ Terminal30Failure : 43|1@1+ (1,0) [0|0] "" XXX
+ SG_ InternalStatus : 41|2@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 40|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringAngleID : 32|8@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringWheelSpeedSign : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringWheelSpeed : 16|15@1+ (0.04375,0) [0|1433.6] "deg/s" XXX
+ SG_ SteeringWheelAngleSign : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringWheelAngle : 0|15@1+ (0.04375,0) [0|1433.6] "deg" XXX
+
+BO_ 1502 PowerSteeringFaults: 7 XXX
+ SG_ WorkshopCode : 48|8@1+ (1,0) [0|0] "" XXX
+ SG_ Multiplexer : 45|3@1+ (1,0) [0|7] "" XXX
+ SG_ SensorCoding : 44|1@1+ (1,0) [0|0] "" XXX
+ SG_ CharacteristicCurveCoding : 40|4@1+ (1,0) [0|15] "curve" XXX
+ SG_ ReadAngleSensorMemory : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ ReadClusterMemory : 38|1@1+ (1,0) [0|0] "" XXX
+ SG_ ReadECUMemory : 37|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringECUFault : 36|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 32|4@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 30|2@1+ (1,0) [0|0] "" XXX
+ SG_ AngleSensorNoCAN_Stored : 29|1@1+ (1,0) [0|0] "" XXX
+ SG_ AngleSensorNoCAN : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClusterNoCAN_Stored : 27|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClusterNoCAN : 26|1@1+ (1,0) [0|0] "" XXX
+ SG_ ECUNoCAN_Stored : 25|1@1+ (1,0) [0|0] "" XXX
+ SG_ ECUNoCAN : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ SupplyShortToGround_Stored : 23|1@1+ (1,0) [0|0] "" XXX
+ SG_ SupplyShortToGround : 22|1@1+ (1,0) [0|0] "" XXX
+ SG_ SupplyShortToPlus_Stored : 21|1@1+ (1,0) [0|0] "" XXX
+ SG_ SupplyShortToPlus : 20|1@1+ (1,0) [0|0] "" XXX
+ SG_ ThermalProtection_Stored : 19|1@1+ (1,0) [0|0] "" XXX
+ SG_ ThermalProtection : 18|1@1+ (1,0) [0|0] "" XXX
+ SG_ ImplausibleSignal_Stored : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ ImplausibleSignal : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorNoComm_Stored : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorNoComm : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorFault_Stored : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorFault : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorOpenCircuit_Stored : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorOpenCircuit : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorShortToGround_Stored : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorShortToGround : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal15Low_Stored : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal15Low : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_03 : 4|2@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal30Low_Stored : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal30Low : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal30High_Stored : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal30High : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 976 PowerSteering_1: 2 XXX
+ SG_ SteeringDTC : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 9|6@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringFaultLamp : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ LoadInfoFault : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ LoadInfo : 0|7@1+ (1,0) [0|127] "A" XXX
+
+BO_ 1312 Cluster_3: 8 XXX
+ SG_ Reserved_01 : 60|4@1+ (1,0) [0|0] "" XXX
+ SG_ Odometer : 40|20@1+ (1,0) [0|1000000] "km" XXX
+ SG_ StandstillTimeFault : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ StandstillTime : 24|15@1+ (4,0) [0|131068] "sec" XXX
+ SG_ Reserved_02 : 20|4@1+ (1,0) [0|0] "" XXX
+ SG_ KeyInfo : 16|4@1+ (1,0) [0|15] "" XXX
+ SG_ MuxCode M : 14|2@1+ (1,0) [0|0] "" XXX
+ SG_ LevelControlInstalled m3 : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ MuxMake m1 : 11|3@1+ (1,0) [0|0] "" XXX
+ SG_ PowerSteeringInstalled m3 : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ DieselPumpInstalled m3 : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringAngleSensorInstalled m3 : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ MuxModelSeries m1 : 8|3@1+ (1,0) [0|0] "" XXX
+ SG_ MuxCountry m0 : 8|6@1+ (1,0) [0|0] "" XXX
+ SG_ AWDInstalled m3 : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ ElectricalSystemInstalled m3 : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ ACCInstalled m3 : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ AirbagInstalled m3 : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ MuxGeneration m1 : 4|4@1+ (1,0) [0|0] "" XXX
+ SG_ ClimateInstalled m3 : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ ABSInstalled m3 : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ EngineInstalled m3 : 0|1@1+ (1,0) [0|0] "" XXX
+ SG_ MuxVariant m1 : 0|4@1+ (1,0) [0|0] "" XXX
+ SG_ MuxLanguage m0 : 0|8@1+ (1,0) [0|0] "" XXX
+ SG_ MuxTireCircumference m2 : 0|12@1+ (1,0) [0|4095] "mm" XXX
+
+BO_ 1056 Cluster_2: 8 XXX
+ SG_ Reserved_01 : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal58sFault : 55|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal58s : 48|7@1+ (1,0) [0|100] "%" XXX
+ SG_ Terminal58dFault : 47|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal58d : 40|7@1+ (1,0) [0|100] "%" XXX
+ SG_ CoolantTemperature : 32|8@1+ (0.75,-48) [-48|142.5] "C" XXX
+ SG_ OilTemperature : 24|8@1+ (1,-60) [-60|194] "C" XXX
+ SG_ OutsideTempUnfiltered : 16|8@1+ (0.5,-50) [-50|77] "C" XXX
+ SG_ OutsideTempFiltered : 8|8@1+ (0.5,-50) [-50|77] "C" XXX
+ SG_ ClusterDTC : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 4|3@1+ (1,0) [0|0] "" XXX
+ SG_ TrailerDetected : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ CoolantTempFault : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ OilTempFault : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ OutsideTempFault : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 800 Cluster_1: 8 XXX
+ SG_ Reserved_01 : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ DisplayedSpeed : 46|10@1+ (0.32,0) [0|325] "km/h" XXX
+ SG_ RightTurnSignal : 45|1@1+ (1,0) [0|0] "" XXX
+ SG_ LeftTurnSignal : 44|1@1+ (1,0) [0|0] "" XXX
+ SG_ SetTimeGap : 43|1@1+ (1,0) [0|0] "" XXX
+ SG_ ADRBuzzerOff : 42|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 40|2@1+ (1,0) [0|0] "" XXX
+ SG_ VehicleSpeed : 25|15@1+ (0.01,0) [0|326] "km/h" XXX
+ SG_ SpeedSource : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ FuelWarning : 23|1@1+ (1,0) [0|0] "" XXX
+ SG_ FuelLevel : 16|7@1+ (1,0) [0|126] "l" XXX
+ SG_ Refueling : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_03 : 12|3@1+ (1,0) [0|0] "" XXX
+ SG_ ActuatorTest : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ ChargingLamp : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeInfo : 8|2@1+ (1,0) [0|0] "" XXX
+ SG_ GlowPlugLamp : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ LowFuelLamp : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ OverheatPrewarning : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ LowCoolant : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ DynamicOilPressureWarning : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ OilPressure : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ FuelLevelFault : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverDoor : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1504 Climate_1: 8 XXX
+ SG_ BumperOutsideTempRaw : 56|8@1+ (0.5,-50) [-50|77] "C" XXX
+ SG_ ClimateDTC : 55|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 50|5@1+ (1,0) [0|0] "" XXX
+ SG_ ACSwitch : 49|1@1+ (1,0) [0|0] "" XXX
+ SG_ TemperatureUnit : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ RadiatorFanCommand : 40|8@1+ (0.4,0) [0|101.6] "%" XXX
+ SG_ BlowerLoad : 32|8@1+ (0.4,0) [0|101.6] "%" XXX
+ SG_ CompressorLoad : 24|8@1+ (0.25,0) [0|63.5] "Nm" XXX
+ SG_ ACPressure : 16|8@1+ (0.2,0) [0|50.8] "bar" XXX
+ SG_ OutsideTempUnfiltered : 8|8@1+ (0.5,-50) [-50|77] "C" XXX
+ SG_ RefrigerantPressureStale : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ CompressorTorqueStale : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ NoHeatRequested : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ CompressorStatus : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ HeatedWindshield : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ HeatedRearWindow : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ AuxHeaterDriverRequest : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ RPMIncrease : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 906 CruiseControl_New: 4 XXX
+ SG_ TiptronicControlFault : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 29|2@1+ (1,0) [0|0] "" XXX
+ SG_ LimiterOn : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ TimeGapAdjustment : 26|2@1+ (1,0) [0|0] "" XXX
+ SG_ TiptronicUp : 25|1@1+ (1,0) [0|0] "" XXX
+ SG_ TiptronicDown : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 20|4@1+ (1,0) [0|15] "" XXX
+ SG_ SenderCoding : 18|2@1+ (1,0) [0|0] "" XXX
+ SG_ Resume : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ Set : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_1 : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ ControlFault : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ LongPressUp : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ LongPressDown : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShortPressUp : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShortPressDown : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ Cancel : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ MainSwitch : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ Checksum : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 904 CruiseControl: 3 XXX
+ SG_ Checksum : 16|8@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ ControlFault : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ Accelerate : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ Decelerate : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ Resume : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ Set : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ Off : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ MainSwitch : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 0|8@1+ (1,0) [0|255] "" XXX
+
+BO_ 1352 Gearbox_4: 3 XXX
+ SG_ TestParameter2 : 16|8@1+ (1,0) [0|255] "" XXX
+ SG_ TestParameter1 : 8|8@1+ (1,0) [0|255] "" XXX
+ SG_ SelectorLighting : 4|4@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ TestEnable : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ ParkingBrakeReminderLamp : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftLock : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1344 Gearbox_2: 8 XXX
+ SG_ SelectedRange : 60|4@1+ (1,0) [0|0] "" XXX
+ SG_ ClusterGearDisplay : 56|4@1+ (1,0) [0|15] "" XXX
+ SG_ ClutchFaultLamp : 55|1@1+ (1,0) [0|0] "" XXX
+ SG_ CreepAdaptationRequest : 54|1@1+ (1,0) [0|0] "" XXX
+ SG_ EcoDisplay : 53|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftLockLamp : 52|1@1+ (1,0) [0|0] "" XXX
+ SG_ SuppressWarnings : 51|1@1+ (1,0) [0|0] "" XXX
+ SG_ Chime : 50|1@1+ (1,0) [0|0] "" XXX
+ SG_ StarterActive : 49|1@1+ (1,0) [0|0] "" XXX
+ SG_ UpshiftLamp : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ SynchronizationTime : 40|8@1+ (20,0) [0|5080] "ms" XXX
+ SG_ InvertedSyncTarget : 32|8@1+ (25,0) [0|6350] "rpm" XXX
+ SG_ SyncRPMTarget : 24|8@1+ (25,0) [0|6350] "rpm" XXX
+ SG_ GradientLimit : 16|8@1+ (10,0) [0|2540] "Nm/s" XXX
+ SG_ IdleRPMTarget : 8|8@1+ (10,0) [0|2540] "rpm" XXX
+ SG_ Counter : 4|4@1+ (1,0) [0|15] "" XXX
+ SG_ ThrottleBlip : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ Ecomatic : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ OverrunFuelCutSupport : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ LFR_AdaptationEnable : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1088 Gearbox_1: 8 XXX
+ SG_ TorqueConverterLoss : 56|8@1+ (0.39,0) [0|99.06] "MDI" XXX
+ SG_ GearboxDTC : 55|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 51|4@1+ (1,0) [0|15] "" XXX
+ SG_ GearEngaged : 50|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftIntent : 49|1@1+ (1,0) [0|0] "" XXX
+ SG_ EngineOff : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ OBDStatus : 46|2@1+ (1,0) [0|0] "" XXX
+ SG_ CoolingPower : 44|2@1+ (1,0) [0|0] "" XXX
+ SG_ LimpMode : 40|4@1+ (1,0) [0|0] "" XXX
+ SG_ RoadLoadIndex : 32|8@1+ (0.249,-31.6) [-31.6|31.6] "" XXX
+ SG_ InternalEngineTorqueTarget : 24|8@1+ (0.39,0) [0|99.06] "MDI" XXX
+ SG_ TransferFunction : 16|8@1+ (0.1,0) [0|25.4] "" XXX
+ SG_ SelectorPosition : 12|4@1+ (1,0) [0|0] "" XXX
+ SG_ TargetOrEngagedGear : 8|4@1+ (1,0) [0|0] "" XXX
+ SG_ TCURequest : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ EngineECUCoding : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ IdleRPMIncrease : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ ConverterLockupClutch : 3|2@1+ (1,0) [0|0] "" XXX
+ SG_ ACCompressorOff : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ GearboxConverterProtection : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftActive : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 912 ComfortGateway_1: 6 XXX
+ SG_ TrailerBrakeLight : 47|1@1+ (1,0) [0|0] "" XXX
+ SG_ TrailerDetected : 46|1@1+ (1,0) [0|0] "" XXX
+ SG_ ECD_AAG_Implausible : 45|1@1+ (1,0) [0|0] "" XXX
+ SG_ BLS_AAG_Implausible : 44|1@1+ (1,0) [0|0] "" XXX
+ SG_ TrailerCounter : 40|4@1+ (1,0) [0|15] "" XXX
+ SG_ Reserved_01 : 34|6@1+ (1,0) [0|0] "" XXX
+ SG_ ECD_ILM_Implausible : 33|1@1+ (1,0) [0|0] "" XXX
+ SG_ BLS_ILM_Implausible : 32|1@1+ (1,0) [0|0] "" XXX
+ SG_ CenterBrakeLampFault : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ RightBrakeLampFault : 30|1@1+ (1,0) [0|0] "" XXX
+ SG_ LeftBrakeLampFault : 29|1@1+ (1,0) [0|0] "" XXX
+ SG_ ReverseLight : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeLightCounter : 24|4@1+ (1,0) [0|15] "" XXX
+ SG_ Reserved_02 : 17|7@1+ (1,0) [0|0] "" XXX
+ SG_ DriverDoorSwitch : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ TPMSFault : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ TPMSWarning1 : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ TPMSWarning2 : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ SpareTireWarning : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ TireWarningRR : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ TireWarningRL : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ TireWarningFR : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ TireWarningFL : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_03 : 5|3@1+ (1,0) [0|0] "" XXX
+ SG_ DriverDoorSwitchStale : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_04 : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ Light1MessageStale : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ TrailerMessageStale : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ TirePressureWarningStale : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1340 Suspension_1: 1 XXX
+ SG_ Reserved_01 : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 6|2@1+ (1,0) [0|0] "" XXX
+ SG_ DampingSetting : 4|3@1+ (1,0) [0|7] "" XXX
+ SG_ RideHeightCommand : 0|4@1+ (1,0) [0|15] "" XXX
+
+BO_ 1472 EPB_1: 8 XXX
+ SG_ TextMessages : 52|4@1+ (1,0) [0|0] "" XXX
+ SG_ AttentionChime : 51|1@1+ (1,0) [0|0] "" XXX
+ SG_ FaultChime : 50|1@1+ (1,0) [0|0] "" XXX
+ SG_ WarningTone : 49|1@1+ (1,0) [0|0] "" XXX
+ SG_ FunctionLamp : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 33|15@1+ (1,0) [0|0] "" XXX
+ SG_ EPB_DTC : 32|1@1+ (1,0) [0|0] "" XXX
+ SG_ InclinationAngle : 24|8@1+ (1,-128) [-128|127] "g" XXX
+ SG_ DecelerationRequest : 24|8@1+ (0.5,0) [0|255] "g" XXX
+ SG_ InclinationSensorStatus : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ ParkingBrakeSwitchInfo : 13|2@1+ (1,0) [0|0] "" XXX
+ SG_ ClampingForce : 8|5@1+ (1,0) [0|30] "kN" XXX
+ SG_ Checksum : 8|8@1+ (1,0) [0|255] "" XXX
+ SG_ ParkingBrakeSwitchStatus : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ ParkingBrakeStatus : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ ParkingBrakeFault : 4|2@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 0|4@1+ (1,0) [0|0] "" XXX
+
+BO_ 1326 PowerSteeringDiag: 3 XXX
+ SG_ WorkshopCode : 16|8@1+ (1,0) [0|0] "" XXX
+ SG_ Multiplexer : 13|3@1+ (1,0) [0|7] "" XXX
+ SG_ SensorCodingCommand : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ CurveCodingCommand : 8|4@1+ (1,0) [0|0] "" XXX
+ SG_ ClearDTCCommand : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 1432 Dampers_1: 2 XXX
+ SG_ Reserved_01 : 12|4@1+ (1,0) [0|0] "" XXX
+ SG_ TextBits : 8|4@1+ (1,0) [0|0] "" XXX
+ SG_ DamperFaultStored : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ SystemStatus : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ CDCButtonStatus : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_03 : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ DamperControlStatus : 0|3@1+ (1,0) [0|7] "" XXX
+
+BO_ 1392 BCM_Load: 4 XXX
+ SG_ DisableAC : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisableSeatVentilation : 30|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisableWasherHeater : 29|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisableSteeringWheelHeater : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisableSeatHeating : 27|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisableMirrorHeating : 26|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisableWindshieldHeating : 25|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisableRearWindowHeating : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ SystemBatteryVoltage : 16|8@1+ (0.05,5) [5|17.7] "V" XXX
+ SG_ HoodSwitch : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ HeadlightLevelControl : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ BCM_DTC : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ StarterBatteryState : 11|2@1+ (1,0) [0|0] "" XXX
+ SG_ SystemBatteryState : 9|2@1+ (1,0) [0|0] "" XXX
+ SG_ IdleRPMIncrease : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ TerminalL : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 4|3@1+ (1,0) [0|0] "" XXX
+ SG_ IgnitionTerminal50 : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ IgnitionTerminalX : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ IgnitionTerminal15 : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ IgnitionTerminalS : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1136 BCM_Cluster: 5 XXX
+ SG_ Reserved_01 : 36|4@1+ (1,0) [0|0] "" XXX
+ SG_ RearSeatbackLockedRR : 35|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearSeatbackLockedRL : 34|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringFaultLampStale : 33|1@1+ (1,0) [0|0] "" XXX
+ SG_ SteeringFaultLamp : 32|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal58sFault : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal58s : 24|7@1+ (1,0) [0|100] "%" XXX
+ SG_ Terminal58dFault : 23|1@1+ (1,0) [0|0] "" XXX
+ SG_ Terminal58d : 16|7@1+ (1,0) [0|100] "%" XXX
+ SG_ Undervoltage : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ TailgateOpen : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ HoodOpen : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearRightDoorOpen : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearLeftDoorOpen : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerDoorOpen : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverDoorOpen : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ ChargingLamp : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_03 : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ ReverseLight : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ AlarmBattery : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ HazardMode : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ TrailerLamp : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ RightTurnLamp : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ LeftTurnLamp : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 424 Brakes_6: 3 XXX
+ SG_ Checksum : 16|8@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 12|4@1+ (1,0) [0|15] "" XXX
+ SG_ BrakePressureStatus : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakePressure : 0|10@1+ (0.3255,-40) [-40|293] "bar" XXX
+
+BO_ 1192 Brakes_5: 8 XXX
+ SG_ Checksum : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 52|4@1+ (1,0) [0|15] "" XXX
+ SG_ ECD_BrakeLight : 51|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontBrakeTemperature : 48|3@1+ (125,125) [125|1000] "C" XXX
+ SG_ Reserved_01 : 40|8@1+ (1,0) [0|0] "" XXX
+ SG_ YawRateOffset : 32|8@1+ (0.05,-6.375) [-6.375|6.375] "deg/s" XXX
+ SG_ BrakePressureSign : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ ESPBrakePressureStatus : 30|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakePressureInvalid : 29|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 28|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakePressure : 16|12@1+ (0.1,0) [0|250] "bar" XXX
+ SG_ YawRateSign : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ YawRateInvalid : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ YawRate : 0|14@1+ (0.01,0) [0|100] "deg/s" XXX
+
+BO_ 672 Brakes_4: 3 XXX
+ SG_ Reserved_01 : 17|7@1+ (1,0) [0|0] "" XXX
+ SG_ ClutchStiffnessUnit : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearClutchABSTarget : 8|8@1+ (0.7874,0) [0|100] "%" XXX
+ SG_ CenterClutchABSTarget : 0|8@1+ (3,-381) [-381|378] "Nm/min" XXX
+
+BO_ 1184 Brakes_3: 8 XXX
+ SG_ WheelSpeedRR : 49|15@1+ (0.01,0) [0|326] "km/h" XXX
+ SG_ Reserved_01 : 48|1@1+ (1,0) [0|0] "" XXX
+ SG_ WheelSpeedRL : 33|15@1+ (0.01,0) [0|326] "km/h" XXX
+ SG_ Reserved_02 : 32|1@1+ (1,0) [0|0] "" XXX
+ SG_ WheelSpeedFR : 17|15@1+ (0.01,0) [0|326] "km/h" XXX
+ SG_ Reserved_03 : 16|1@1+ (0.01,0) [0|325] "km/h" XXX
+ SG_ WheelSpeedFL : 1|15@1+ (0.01,0) [0|326] "km/h" XXX
+ SG_ Reserved_04 : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1440 Brakes_2: 8 XXX
+ SG_ MeasuredLateralAccel : 63|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 62|1@1+ (1,0) [0|0] "" XXX
+ SG_ PulseCount : 56|6@1+ (1,0) [0|63] "" XXX
+ SG_ DistancePulseFault : 55|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_02 : 54|1@1+ (1,0) [0|0] "" XXX
+ SG_ DDSWarningLamp : 53|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeDTC : 52|1@1+ (1,0) [0|0] "" XXX
+ SG_ DistancePulseCounterStatus : 51|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontAxleDistancePulses : 40|11@1+ (1,0) [0|2047] "" XXX
+ SG_ Timestamp : 24|16@1+ (1,0) [0|65535] "tics" XXX
+ SG_ AverageWheelSpeed : 9|15@1+ (0.002,0) [0|65.278] "rev/s" XXX
+ SG_ LateralAccelTimerTick M : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ Timer m1 : 0|8@1+ (0.04,0) [0|10.2] "usec" XXX
+ SG_ LateralAcceleration m0 : 0|8@1+ (0.01,-1.27) [-1.27|1.27] "g" XXX
+
+BO_ 416 Brakes_1: 8 XXX
+ SG_ SubstituteSpeed : 63|1@1+ (1,0) [0|0] "" XXX
+ SG_ ESPSystemStatus : 62|1@1+ (1,0) [0|0] "" XXX
+ SG_ ESPPassiveButton : 61|1@1+ (1,0) [0|0] "" XXX
+ SG_ ASRController : 60|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 56|4@1+ (1,0) [0|15] "" XXX
+ SG_ MSRInterventionTorque : 48|8@1+ (0.39,0) [0|99.06] "MDI" XXX
+ SG_ ASRFastTorque : 40|8@1+ (0.39,0) [0|99.06] "MDI" XXX
+ SG_ ASRSlowTorque : 32|8@1+ (0.39,0) [0|99.06] "MDI" XXX
+ SG_ VehicleSpeed : 17|15@1+ (0.01,0) [0|326.39] "km/h" XXX
+ SG_ ActiveBrakeBooster : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ ABSDiagnostics : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ RoughRoadSuppressionFault : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ RoughRoadSuppression : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverBraking : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ BrakeWarningLamp : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ ASR_ESPLamp : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ ABSLamp : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ EBDIntervention : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ ASRShiftInfluence : 5|2@1+ (1,0) [0|0] "" XXX
+ SG_ ESPIntervention : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ EDLIntervention : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ ABSBraking : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ MSRRequest : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ ASRRequest : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 680 BrakeBooster_1: 3 XXX
+ SG_ BoosterDTC : 23|1@1+ (1,0) [0|0] "" XXX
+ SG_ ReleaseSwitchImplausible : 22|1@1+ (1,0) [0|0] "" XXX
+ SG_ StandbyPosition : 21|1@1+ (1,0) [0|0] "" XXX
+ SG_ ADRRelayOpen : 20|1@1+ (1,0) [0|0] "" XXX
+ SG_ BoosterControlStatus : 19|1@1+ (1,0) [0|0] "" XXX
+ SG_ BoosterAvailable : 18|1@1+ (1,0) [0|0] "" XXX
+ SG_ BoosterIntervention : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverBrakeIntervention : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 12|4@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ Checksum : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 1400 BatteryManager_1: 1 XXX
+ SG_ BatteryDTC : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ PowerRelay : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ StarterCableMeasurement : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ StarterCableStatus : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ SystemBatteryRelay : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ StarterBatteryCharge : 1|2@1+ (1,0) [0|0] "" XXX
+ SG_ StartMode : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 704 AWD_1: 5 XXX
+ SG_ RearClutchStiffness : 32|8@1+ (0.7874,0) [0|100] "%" XXX
+ SG_ AWD_DTC : 31|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 26|5@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftPrewarning : 25|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftActive : 24|1@1+ (1,0) [0|0] "" XXX
+ SG_ PNGGearInfo : 20|4@1+ (1,0) [0|0] "" XXX
+ SG_ PNGDisplayFlashing : 19|1@1+ (1,0) [0|0] "" XXX
+ SG_ PNGStatus : 16|3@1+ (1,0) [0|0] "" XXX
+ SG_ CenterClutchStiffness : 8|8@1+ (3,-381) [-381|378] "Nm/min" XXX
+ SG_ ClutchStiffnessUnit : 7|1@1+ (1,0) [0|0] "" XXX
+ SG_ SpeedLimit : 6|1@1+ (1,0) [0|0] "" XXX
+ SG_ AWDWarningLamp : 5|1@1+ (1,0) [0|0] "" XXX
+ SG_ LimpMode : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClutchFullyOpen : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ ClutchStiffnessFault : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ OverheatProtection : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ AWDClutchFault : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 1360 Airbag_2: 2 XXX
+ SG_ PassengerOOP : 14|2@1+ (1,0) [0|0] "" XXX
+ SG_ DriverOOP : 12|2@1+ (1,0) [0|0] "" XXX
+ SG_ CenterRearOccupancy : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ RightRearOccupancy : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ LeftRearOccupancy : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerSeatOccupancy : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ ChecksumReserved : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 80 Airbag_1: 4 XXX
+ SG_ Checksum : 24|8@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 20|4@1+ (1,0) [0|15] "" XXX
+ SG_ AirbagDTC : 19|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 18|1@1+ (1,0) [0|0] "" XXX
+ SG_ ActuatorTest : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ Diagnostics : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerBeltWarning : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerBeltSwitch : 14|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverBeltWarning : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverBeltSwitch : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ AirbagSystemFault : 11|1@1+ (1,0) [0|0] "" XXX
+ SG_ ChildSeatDetected : 10|1@1+ (1,0) [0|0] "" XXX
+ SG_ AirbagDisabled : 9|1@1+ (1,0) [0|0] "" XXX
+ SG_ AirbagLamp : 8|1@1+ (1,0) [0|0] "" XXX
+ SG_ CrashIntensity : 5|3@1+ (1,0) [0|111] "B" XXX
+ SG_ Rollover : 4|1@1+ (1,0) [0|0] "" XXX
+ SG_ PassengerSideCrash : 3|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverSideCrash : 2|1@1+ (1,0) [0|0] "" XXX
+ SG_ RearCrash : 1|1@1+ (1,0) [0|0] "" XXX
+ SG_ FrontCrash : 0|1@1+ (1,0) [0|0] "" XXX
+
+BO_ 864 ADR_System: 8 XXX
+ SG_ Checksum : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved1 : 52|4@1+ (1,0) [0|0] "" XXX
+ SG_ MeasuredTimeGap : 48|4@1+ (1,0) [0|15] "" XXX
+ SG_ ADR_DTC : 47|1@1+ (1,0) [0|0] "" XXX
+ SG_ BoosterDTC : 46|1@1+ (1,0) [0|0] "" XXX
+ SG_ ADRRelayOpen : 45|1@1+ (1,0) [0|0] "" XXX
+ SG_ BoosterStatus : 43|2@1+ (1,0) [0|0] "" XXX
+ SG_ BoosterIntervention : 42|1@1+ (1,0) [0|0] "" XXX
+ SG_ ReleaseSwitchImplausible : 41|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverBrakeIntervention : 40|1@1+ (1,0) [0|0] "" XXX
+ SG_ SensorBlind : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverAlertVisual : 38|1@1+ (1,0) [0|0] "" XXX
+ SG_ Chime2 : 37|1@1+ (1,0) [0|0] "" XXX
+ SG_ Chime1 : 36|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftRequest : 34|2@1+ (1,0) [0|0] "" XXX
+ SG_ DisplayPriority : 33|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisplayTime : 32|1@1+ (1,0) [0|0] "" XXX
+ SG_ TargetSpeed : 24|8@1+ (1,0) [0|254] "km/h" XXX
+ SG_ ObjectDetected : 22|2@1+ (1,0) [0|0] "" XXX
+ SG_ SetTimeGap : 18|4@1+ (1,0) [0|15] "" XXX
+ SG_ BoosterSynchronization : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ TorqueRequestEnable : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ PreventFuelCutoff : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ Status : 13|2@1+ (1,0) [0|0] "" XXX
+ SG_ Fault : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ TorqueRequest : 0|8@1+ (0.39,0) [0|99] "MDI" XXX
+
+BO_ 608 ADR_2: 4 XXX
+ SG_ Reserved_01 : 27|5@1+ (1,0) [0|0] "" XXX
+ SG_ BrakePressureRequest : 16|11@1+ (0.0625,0) [0|127.9375] "bar" XXX
+ SG_ Reserved_02 : 14|2@1+ (1,0) [0|0] "" XXX
+ SG_ RelayTestFault : 13|1@1+ (1,0) [0|0] "" XXX
+ SG_ Standby : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ Checksum : 0|8@1+ (1,0) [0|0] "" XXX
+
+BO_ 1324 ADR_1: 8 XXX
+ SG_ Checksum : 56|8@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved_01 : 52|4@1+ (1,0) [0|0] "" XXX
+ SG_ MeasuredTimeGap : 48|4@1+ (1,0) [0|15] "" XXX
+ SG_ ADR_DTC : 47|1@1+ (1,0) [0|0] "" XXX
+ SG_ Reserved1 : 40|7@1+ (1,0) [0|0] "" XXX
+ SG_ SensorBlind : 39|1@1+ (1,0) [0|0] "" XXX
+ SG_ DriverAlertVisual : 38|1@1+ (1,0) [0|0] "" XXX
+ SG_ Chime2 : 37|1@1+ (1,0) [0|0] "" XXX
+ SG_ Chime1 : 36|1@1+ (1,0) [0|0] "" XXX
+ SG_ ShiftRequest : 34|2@1+ (1,0) [0|0] "" XXX
+ SG_ DisplayPriority : 33|1@1+ (1,0) [0|0] "" XXX
+ SG_ DisplayTime : 32|1@1+ (1,0) [0|0] "" XXX
+ SG_ TargetSpeed : 24|8@1+ (1,0) [0|254] "km/h" XXX
+ SG_ ObjectDetected : 22|2@1+ (1,0) [0|0] "" XXX
+ SG_ SetTimeGap : 18|4@1+ (1,0) [0|15] "" XXX
+ SG_ BoosterSynchronization : 17|1@1+ (1,0) [0|0] "" XXX
+ SG_ TorqueRequestEnable : 16|1@1+ (1,0) [0|0] "" XXX
+ SG_ PreventFuelCutoff : 15|1@1+ (1,0) [0|0] "" XXX
+ SG_ Status : 13|2@1+ (1,0) [0|0] "" XXX
+ SG_ Fault : 12|1@1+ (1,0) [0|0] "" XXX
+ SG_ Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ TorqueRequest : 0|8@1+ (0.39,0) [0|99] "MDI" XXX
+
+BO_ 210 PQ_HCA: 8 XXX
+ SG_ HCA_Torque : 16|15@1+ (1,0) [0|32767] "" XXX
+ SG_ UnknownBit : 34|1@0+ (1,0) [0|1] "" XXX
+ SG_ HCA_TorqueSign : 31|1@0+ (1,0) [0|1] "" XXX
+ SG_ PQ_HCA_Counter : 8|4@1+ (1,0) [0|15] "" XXX
+ SG_ PQ_HCA_Checksum : 0|4@1+ (1,0) [0|15] "" XXX
+
+BO_ 1490 VIN_1: 8 XXX
