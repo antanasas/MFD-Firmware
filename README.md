@@ -1,6 +1,9 @@
 # MFD-Firmware
 VAG MFD display based on esp32-s3(N16R8) + 3.2" LCD 320x480 <br>
-<img width="220" alt="DSC_0006" src="https://github.com/user-attachments/assets/fb235078-cc59-4a9c-8a44-0c291b28b94e" /><br>
+<img width="220" alt="DSC_0006" src="https://github.com/user-attachments/assets/fb235078-cc59-4a9c-8a44-0c291b28b94e" />
+<img width="600" alt="VW instrument cluster with red TFT display" src="https://github.com/user-attachments/assets/bd810393-cbb1-40b2-a498-10c211247fa7" />
+
+<br>
 Under development... <br>
 Designed for the VW T4, Golf Mk4, and Passat B5.5. However, it can also be adapted for newer VAG group vehicles.
 <h2>Things done:</h2>
