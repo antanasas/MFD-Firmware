@@ -39,6 +39,7 @@ Under development... <br>
 <li>Fuel consumption calculations;</li>
 <li>Sleep and wakeup;</li>
 <li>Add web selections for parameters sources(Can addr, kline or wired to GPIO);</li> 
+  <li>Add more screenshots to github...</li>
  <li>Lots of tests...........</li>
 </ul>
 
